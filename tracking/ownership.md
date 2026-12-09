@@ -1,6 +1,7 @@
 | Item | Kind | Owner task | Status |
 |---|---|---|---|
 | implementation/backend/pom.xml | file | READING/T-001 | In progress |
+| implementation/backend/src/main/resources/application.properties | file | READING/T-001 | In progress |
 | implementation/backend/.mvn/wrapper/maven-wrapper.properties | file | READING/T-001 | In progress |
 | implementation/backend/mvnw | file | READING/T-001 | In progress |
 | implementation/backend/mvnw.cmd | file | READING/T-001 | In progress |
