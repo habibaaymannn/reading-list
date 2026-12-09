@@ -1,0 +1,17 @@
+﻿{
+    "actor":  {
+                  "name":  "Habiba",
+                  "type":  "person"
+              },
+    "ops":  [
+                {
+                    "op":  "set",
+                    "entry":  "DAT-05.1",
+                    "value":  "strong"
+                },
+                {
+                    "op":  "confirm",
+                    "entry":  "DAT-05.1"
+                }
+            ]
+}

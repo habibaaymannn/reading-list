@@ -1,0 +1,19 @@
+﻿{
+    "actor":  {
+                  "name":  "Habiba",
+                  "type":  "person"
+              },
+    "ops":  [
+                {
+                    "factor":  "storeKind",
+                    "op":  "set-factor",
+                    "entry":  "DAT-01.1",
+                    "value":  "relational"
+                },
+                {
+                    "factor":  "storeKind",
+                    "op":  "confirm",
+                    "entry":  "DAT-01.1"
+                }
+            ]
+}

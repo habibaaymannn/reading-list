@@ -1,0 +1,15 @@
+﻿{
+    "actor":  {
+                  "name":  "Habiba",
+                  "type":  "person"
+              },
+    "ops":  [
+                {
+                    "status":  "Draft",
+                    "key":  "READING",
+                    "op":  "set-brd",
+                    "path":  "../brd-reading-list/reading-list-brd-master.md",
+                    "version":  "1.0"
+                }
+            ]
+}

@@ -1,0 +1,52 @@
+# READING/T-001 - Spring Boot application and Maven scaffold
+
+| Field | Value |
+|---|---|
+| Status | Planned |
+| Phase / Layer | P1 / foundation |
+| Slice | - |
+| depends_on | - |
+| Unblocks | READING/T-002, READING/T-014 |
+| Size | M (one session) |
+| Risk | medium (runtime and build setup) |
+| Agent / started / finished | - |
+| Start commit | - |
+| Layers to touch | foundation (LLD 6.3) · api (LLD 9.1) |
+
+## Goal
+Create the Java 21 / Spring Boot application shell with Maven Wrapper and the approved backend dependencies.
+
+## Realises
+- [READING/UC-01](../../../brd-reading-list/06a-use-cases-book-owner.md#uc-01-add-a-book), [UC-02](../../../brd-reading-list/06a-use-cases-book-owner.md#uc-02-view-the-book-list), [UC-03](../../../brd-reading-list/06a-use-cases-book-owner.md#uc-03-change-reading-status), and [UC-04](../../../brd-reading-list/06a-use-cases-book-owner.md#uc-04-rate-a-finished-book): runtime foundation for all four flows.
+
+## Implements (LLD / SDD)
+- [LLD 6.3 Runtime Stack](../../../lld-reading-list/03-architecture.md#63-runtime-stack)
+- [LLD 6.2a Process and Profile Wiring](../../../lld-reading-list/03-architecture.md#62a-process-and-profile-wiring)
+- [SDD §7.3 Use Case Traceability](../../../sdd-reading-list/03-users-and-use-cases.md#73-use-case-traceability)
+
+## Why this way
+- Straight implementation of the approved Java 21 / Spring Boot stack in LLD 6.3; the local app remains one long-running application as described in LLD 6.2a.
+- Pin the Maven Wrapper distribution version as required by LLD 6.3; resolve any stack-version conflict before implementation.
+
+## Owns
+- file `implementation/backend/pom.xml`
+- file `implementation/backend/.mvn/wrapper/maven-wrapper.properties`
+- file `implementation/backend/mvnw`
+- file `implementation/backend/mvnw.cmd`
+- class `ReadingListApplication`
+
+## Touches
+
+## Definition of done
+- [ ] Maven Wrapper and Spring Boot app start successfully.
+- [ ] Spring Web, Spring Data JPA, and PostgreSQL JDBC dependencies match the approved stack.
+- [ ] Maven Wrapper distribution version is pinned and recorded.
+- [ ] Commits carry `Task: READING/T-001`.
+
+## Tests
+- no test: LLD 16.2 and 16.3 exclude unit and integration tests; browser coverage is tracked separately.
+
+## History
+| Date | Agent | From → To | Reason |
+|---|---|---|---|
+| 2026-12-09 | codex | - → Planned | plan READING/P1 |

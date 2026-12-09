@@ -1,0 +1,17 @@
+﻿{
+    "actor":  {
+                  "name":  "Habiba",
+                  "type":  "person"
+              },
+    "ops":  [
+                {
+                    "op":  "set",
+                    "entry":  "DAT-06.1",
+                    "value":  "Retain each book until the owner removes it or resets the local list; no automatic expiry or legal archive."
+                },
+                {
+                    "op":  "confirm",
+                    "entry":  "DAT-06.1"
+                }
+            ]
+}

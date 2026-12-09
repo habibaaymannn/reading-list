@@ -1,0 +1,13 @@
+﻿{
+    "actor":  {
+                  "name":  "E2E Architect",
+                  "type":  "agent"
+              },
+    "ops":  [
+                {
+                    "group":  null,
+                    "op":  "set-run",
+                    "stage":  4
+                }
+            ]
+}

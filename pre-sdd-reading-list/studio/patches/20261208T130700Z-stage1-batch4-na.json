@@ -1,0 +1,6 @@
+{
+  "actor": { "type": "person", "name": "Habiba" },
+  "ops": [
+    { "op": "na", "entry": "ECO-01.1", "reason": "Not important in this project, per Habiba's standing instruction." }
+  ]
+}

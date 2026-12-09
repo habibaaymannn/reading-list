@@ -1,0 +1,17 @@
+﻿{
+    "actor":  {
+                  "name":  "Habiba",
+                  "type":  "person"
+              },
+    "ops":  [
+                {
+                    "op":  "set",
+                    "entry":  "BUS-01.1",
+                    "value":  "Build a simple personal Reading List app to practice the builder skills across BRD, Pre-SDD, SDD, LLD, and implementation unifiers. The app should be easy to read and use; no numeric success KPI is needed for this local practice project."
+                },
+                {
+                    "op":  "confirm",
+                    "entry":  "BUS-01.1"
+                }
+            ]
+}

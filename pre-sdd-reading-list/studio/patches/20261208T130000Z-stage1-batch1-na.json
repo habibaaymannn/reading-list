@@ -1,0 +1,10 @@
+{
+  "actor": { "type": "person", "name": "Habiba" },
+  "ops": [
+    { "op": "na", "entry": "HDR-07.1", "reason": "Not important in this project, per Habiba." },
+    { "op": "na", "entry": "HDR-08.1", "reason": "Not important in this project, per Habiba." },
+    { "op": "na", "entry": "BUS-05.1", "reason": "No launch deadline or blackout window is important in this project, per Habiba." },
+    { "op": "na", "entry": "CAP-01.1", "reason": "Transaction counts are not important in this project, per Habiba." },
+    { "op": "set-run", "stage": 1, "group": null }
+  ]
+}

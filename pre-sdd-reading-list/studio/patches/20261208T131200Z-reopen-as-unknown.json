@@ -1,0 +1,92 @@
+﻿{
+    "actor":  {
+                  "name":  "Habiba",
+                  "type":  "person"
+              },
+    "ops":  [
+                {
+                    "op":  "open",
+                    "entry":  "HDR-01.1"
+                },
+                {
+                    "op":  "open",
+                    "entry":  "HDR-02.1"
+                },
+                {
+                    "op":  "open",
+                    "entry":  "HDR-03.1"
+                },
+                {
+                    "op":  "open",
+                    "entry":  "HDR-04.1"
+                },
+                {
+                    "op":  "open",
+                    "entry":  "HDR-05.1"
+                },
+                {
+                    "op":  "open",
+                    "entry":  "HDR-06.1"
+                },
+                {
+                    "op":  "open",
+                    "entry":  "HDR-07.1"
+                },
+                {
+                    "op":  "open",
+                    "entry":  "HDR-08.1"
+                },
+                {
+                    "op":  "open",
+                    "entry":  "HDR-09.1"
+                },
+                {
+                    "op":  "open",
+                    "entry":  "HDR-10.1"
+                },
+                {
+                    "op":  "open",
+                    "entry":  "BUS-05.1"
+                },
+                {
+                    "op":  "open",
+                    "entry":  "CAP-01.1"
+                },
+                {
+                    "op":  "open",
+                    "entry":  "CAP-03.1"
+                },
+                {
+                    "op":  "open",
+                    "entry":  "CAP-04.1"
+                },
+                {
+                    "op":  "open",
+                    "entry":  "CAP-07.1"
+                },
+                {
+                    "op":  "open",
+                    "entry":  "REL-01.1"
+                },
+                {
+                    "op":  "open",
+                    "entry":  "REL-03.1"
+                },
+                {
+                    "op":  "open",
+                    "entry":  "REL-04.1"
+                },
+                {
+                    "op":  "open",
+                    "entry":  "REL-05.1"
+                },
+                {
+                    "op":  "open",
+                    "entry":  "DAT-02.1"
+                },
+                {
+                    "op":  "open",
+                    "entry":  "ECO-01.1"
+                }
+            ]
+}

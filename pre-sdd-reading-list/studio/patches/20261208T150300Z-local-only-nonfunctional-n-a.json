@@ -1,0 +1,113 @@
+﻿{
+    "actor":  {
+                  "name":  "Habiba",
+                  "type":  "person"
+              },
+    "ops":  [
+                {
+                    "op":  "na",
+                    "entry":  "CAP-01.1",
+                    "reason":  "Local single-user practice app with no deployment; platform-scale capacity and numeric performance targets are out of scope."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "CAP-02.1",
+                    "reason":  "Local single-user practice app with no deployment; platform-scale capacity and numeric performance targets are out of scope."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "CAP-03.1",
+                    "reason":  "Local single-user practice app with no deployment; platform-scale capacity and numeric performance targets are out of scope."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "CAP-04.1",
+                    "reason":  "Local single-user practice app with no deployment; platform-scale capacity and numeric performance targets are out of scope."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "CAP-05.1",
+                    "reason":  "Local single-user practice app with no deployment; platform-scale capacity and numeric performance targets are out of scope."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "CAP-06.1",
+                    "reason":  "Local single-user practice app with no deployment; platform-scale capacity and numeric performance targets are out of scope."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "CAP-07.1",
+                    "reason":  "Local single-user practice app with no deployment; platform-scale capacity and numeric performance targets are out of scope."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "CAP-08.1",
+                    "reason":  "Local single-user practice app with no deployment; platform-scale capacity and numeric performance targets are out of scope."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "CAP-09.1",
+                    "reason":  "Local single-user practice app with no deployment; platform-scale capacity and numeric performance targets are out of scope."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "CAP-10.1",
+                    "reason":  "Local single-user practice app with no deployment; platform-scale capacity and numeric performance targets are out of scope."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "CAP-11.1",
+                    "reason":  "Local single-user practice app with no deployment; platform-scale capacity and numeric performance targets are out of scope."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "CAP-12.1",
+                    "reason":  "Local single-user practice app with no deployment; platform-scale capacity and numeric performance targets are out of scope."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "DAT-02.1",
+                    "reason":  "No storage sizing or growth forecast is needed for a local practice app; no capacity plan is in scope."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "DAT-08.1",
+                    "reason":  "No reporting, analytics, batch export, or reconciliation use case is in the BRD."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "DAT-09.1",
+                    "reason":  "No backup or restore is required; Habiba accepts rebuilding the list if local data is lost."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "ECO-01.1",
+                    "reason":  "No deployment, procurement, or commercial operation is planned for this local practice app."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "ECO-02.1",
+                    "reason":  "No deployment, procurement, or commercial operation is planned for this local practice app."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "ECO-03.1",
+                    "reason":  "No deployment, procurement, or commercial operation is planned for this local practice app."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "ECO-04.1",
+                    "reason":  "No deployment, procurement, or commercial operation is planned for this local practice app."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "ECO-05.1",
+                    "reason":  "No deployment, procurement, or commercial operation is planned for this local practice app."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "ECO-06.1",
+                    "reason":  "No deployment, procurement, or commercial operation is planned for this local practice app."
+                }
+            ]
+}

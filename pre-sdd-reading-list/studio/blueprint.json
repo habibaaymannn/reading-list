@@ -1,0 +1,4055 @@
+{
+  "schema_version": "2.0.0",
+  "project": {
+    "id": "READING-LIST",
+    "name": "Reading List",
+    "slug": "reading-list",
+    "path_code": "GF-OP",
+    "change_type": "GF",
+    "target_hosting": "OP",
+    "source_to_target": "Not applicable",
+    "project_status": "G3 Approved"
+  },
+  "sources": {
+    "pre_sdd": {
+      "path": "reading-list-pre-sdd-master.md",
+      "version": "1.1",
+      "approval_status": "approved"
+    },
+    "brds": [
+      {
+        "key": "READING",
+        "path": "../brd-reading-list/reading-list-brd-master.md",
+        "version": "1.0",
+        "status": "Draft"
+      }
+    ],
+    "engine": {
+      "name": "pre-sdd-engine",
+      "version": "3.0.0"
+    },
+    "skill": {
+      "name": "pre-sdd-unifier",
+      "version": "1.0.0"
+    }
+  },
+  "requirements": [
+    {
+      "id": "HDR-01.1",
+      "item": "HDR-01",
+      "group": "HDR",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": "Reading List",
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "confirmed",
+      "na_reason": null,
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": null,
+      "owner_name": null,
+      "due": null,
+      "evidence": "Reading List",
+      "confirmed_by": "Habiba",
+      "confirmed_at": "2026-12-08T14:43:48.776Z",
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "HDR-02.1",
+      "item": "HDR-02",
+      "group": "HDR",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "Not applicable: this is a personal practice app with no business sponsor.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": null,
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "HDR-03.1",
+      "item": "HDR-03",
+      "group": "HDR",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": "Habiba",
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "confirmed",
+      "na_reason": null,
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": null,
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": "Habiba",
+      "confirmed_at": "2026-12-08T14:44:47.016Z",
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "HDR-04.1",
+      "item": "HDR-04",
+      "group": "HDR",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": "Habiba",
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "confirmed",
+      "na_reason": null,
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": null,
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": "Habiba",
+      "confirmed_at": "2026-12-08T14:43:00.624Z",
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "HDR-05.1",
+      "item": "HDR-05",
+      "group": "HDR",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": "Habiba",
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "confirmed",
+      "na_reason": null,
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": null,
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": "Habiba",
+      "confirmed_at": "2026-12-08T14:45:35.425Z",
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "HDR-06.1",
+      "item": "HDR-06",
+      "group": "HDR",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": "Habiba",
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "confirmed",
+      "na_reason": null,
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": null,
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": "Habiba",
+      "confirmed_at": "2026-12-08T14:45:35.425Z",
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "HDR-07.1",
+      "item": "HDR-07",
+      "group": "HDR",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": "greenfield",
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "confirmed",
+      "na_reason": null,
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": null,
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": "Habiba",
+      "confirmed_at": "2026-12-08T14:46:25.342Z",
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "HDR-08.1",
+      "item": "HDR-08",
+      "group": "HDR",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": "onprem",
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "confirmed",
+      "na_reason": null,
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": null,
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": "Habiba",
+      "confirmed_at": "2026-12-08T14:47:08.308Z",
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "HDR-09.1",
+      "item": "HDR-09",
+      "group": "HDR",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "Greenfield local app; no existing source platform.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": null,
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "HDR-10.1",
+      "item": "HDR-10",
+      "group": "HDR",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": "none",
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "confirmed",
+      "na_reason": null,
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": null,
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": "Habiba",
+      "confirmed_at": "2026-12-08T14:47:08.308Z",
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "BUS-01.1",
+      "item": "BUS-01",
+      "group": "BUS",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": "Build a simple personal Reading List app to practice the builder skills across BRD, Pre-SDD, SDD, LLD, and implementation unifiers. The app should be easy to read and use; no numeric success KPI is needed for this local practice project.",
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "confirmed",
+      "na_reason": null,
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "B",
+      "owner_name": null,
+      "due": null,
+      "evidence": "The owner needs one place to remember books they plan to read and keep track of books they have finished.",
+      "confirmed_by": "Habiba",
+      "confirmed_at": "2026-12-08T15:23:59.012Z",
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "BUS-02.1",
+      "item": "BUS-02",
+      "group": "BUS",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": "All four core journeys (Add a Book, View List, Change Status, Rate Finished Book) have equal priority. App unavailability causes temporary inconvenience only; no safety or financial impact.",
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "confirmed",
+      "na_reason": null,
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "B",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": "Habiba",
+      "confirmed_at": "2026-12-08T14:48:50.080Z",
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "BUS-03.1",
+      "item": "BUS-03",
+      "group": "BUS",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": "In scope: add books, view the personal list, change reading status, and optionally rate finished books. Out of scope: accounts and sharing.",
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "confirmed",
+      "na_reason": null,
+      "source": {
+        "type": "brd",
+        "text": "BRD: READING 04"
+      },
+      "owner": "B",
+      "owner_name": null,
+      "due": null,
+      "evidence": "The In Scope and Out of Scope sections list these capabilities and exclusions.",
+      "confirmed_by": "Habiba",
+      "confirmed_at": "2026-12-08T14:53:09.786Z",
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "BUS-04.1",
+      "item": "BUS-04",
+      "group": "BUS",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": "No financial or safety impact. If the local app is unavailable, the owner experiences temporary inconvenience only.",
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "confirmed",
+      "na_reason": null,
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "B",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": "Habiba",
+      "confirmed_at": "2026-12-08T14:50:25.028Z",
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "BUS-05.1",
+      "item": "BUS-05",
+      "group": "BUS",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": "No launch date or hard deadline. This is a local practice app with no deployment.",
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "confirmed",
+      "na_reason": null,
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "B",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": "Habiba",
+      "confirmed_at": "2026-12-08T14:51:41.121Z",
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "BUS-06.1",
+      "item": "BUS-06",
+      "group": "BUS",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": "One owner. English book details and status labels. Geography and accessibility or localization commitments are not specified.",
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "confirmed",
+      "na_reason": null,
+      "source": {
+        "type": "brd",
+        "text": "BRD: READING 02"
+      },
+      "owner": "B",
+      "owner_name": null,
+      "due": null,
+      "evidence": "The Facts section states one person uses the app; chunk 11 names English status names and book details.",
+      "confirmed_by": "Habiba",
+      "confirmed_at": "2026-12-08T14:53:09.786Z",
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "BUS-07.1",
+      "item": "BUS-07",
+      "group": "BUS",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": "No user accounts and no sharing with other people.",
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "hard",
+      "verification": null,
+      "status": "confirmed",
+      "na_reason": null,
+      "source": {
+        "type": "brd",
+        "text": "BRD: READING 04"
+      },
+      "owner": "B",
+      "owner_name": null,
+      "due": null,
+      "evidence": "The Out of Scope section excludes user accounts and sharing.",
+      "confirmed_by": "Habiba",
+      "confirmed_at": "2026-12-08T14:53:09.786Z",
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "BUS-08.1",
+      "item": "BUS-08",
+      "group": "BUS",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "hard",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "No customer, partner, or commercial obligations apply to this personal local practice app.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "B",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "CAP-01.1",
+      "item": "CAP-01",
+      "group": "CAP",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": "transactions/day",
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "forecast",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "Local single-user practice app with no deployment; platform-scale capacity and numeric performance targets are out of scope.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "B+E",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "CAP-02.1",
+      "item": "CAP-02",
+      "group": "CAP",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": "req/s",
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "Local single-user practice app with no deployment; platform-scale capacity and numeric performance targets are out of scope.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "B+E",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {
+        "callsPerTxn": {
+          "value": 3,
+          "status": "estimated",
+          "source": {
+            "type": "default",
+            "text": "Default: policy appendix v1"
+          },
+          "confirmed_by": null,
+          "confirmed_at": null
+        },
+        "requestFactor": {
+          "value": 1.1,
+          "status": "estimated",
+          "source": {
+            "type": "default",
+            "text": "Default: policy appendix v1"
+          },
+          "confirmed_by": null,
+          "confirmed_at": null
+        }
+      }
+    },
+    {
+      "id": "CAP-03.1",
+      "item": "CAP-03",
+      "group": "CAP",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "forecast",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "Local single-user practice app with no deployment; platform-scale capacity and numeric performance targets are out of scope.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "B+E",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "CAP-04.1",
+      "item": "CAP-04",
+      "group": "CAP",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": "×",
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "forecast",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "Local single-user practice app with no deployment; platform-scale capacity and numeric performance targets are out of scope.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "B+E",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {
+        "utilization": {
+          "value": 0.65,
+          "status": "estimated",
+          "source": {
+            "type": "default",
+            "text": "Default: policy appendix v1"
+          },
+          "confirmed_by": null,
+          "confirmed_at": null
+        }
+      }
+    },
+    {
+      "id": "CAP-05.1",
+      "item": "CAP-05",
+      "group": "CAP",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": "%/yr",
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "forecast",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "Local single-user practice app with no deployment; platform-scale capacity and numeric performance targets are out of scope.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "B",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "CAP-06.1",
+      "item": "CAP-06",
+      "group": "CAP",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "forecast",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "Local single-user practice app with no deployment; platform-scale capacity and numeric performance targets are out of scope.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "B+E",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {
+        "requestKB": {
+          "value": null,
+          "status": "open",
+          "source": {
+            "type": "none",
+            "text": ""
+          },
+          "confirmed_by": null,
+          "confirmed_at": null
+        },
+        "responseKB": {
+          "value": null,
+          "status": "open",
+          "source": {
+            "type": "none",
+            "text": ""
+          },
+          "confirmed_by": null,
+          "confirmed_at": null
+        },
+        "networkOverhead": {
+          "value": 1.2,
+          "status": "estimated",
+          "source": {
+            "type": "default",
+            "text": "Default: policy appendix v1"
+          },
+          "confirmed_by": null,
+          "confirmed_at": null
+        }
+      }
+    },
+    {
+      "id": "CAP-07.1",
+      "item": "CAP-07",
+      "group": "CAP",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": "ms",
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "Local single-user practice app with no deployment; platform-scale capacity and numeric performance targets are out of scope.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "B+E",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {
+        "meanLatencyMs": {
+          "value": 120,
+          "status": "estimated",
+          "source": {
+            "type": "default",
+            "text": "Default: policy appendix v1"
+          },
+          "confirmed_by": null,
+          "confirmed_at": null
+        }
+      }
+    },
+    {
+      "id": "CAP-08.1",
+      "item": "CAP-08",
+      "group": "CAP",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "assumption",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "Local single-user practice app with no deployment; platform-scale capacity and numeric performance targets are out of scope.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "B+E",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "CAP-09.1",
+      "item": "CAP-09",
+      "group": "CAP",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "Local single-user practice app with no deployment; platform-scale capacity and numeric performance targets are out of scope.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "B+E",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "CAP-10.1",
+      "item": "CAP-10",
+      "group": "CAP",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": "%",
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "forecast",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "Local single-user practice app with no deployment; platform-scale capacity and numeric performance targets are out of scope.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "B+E",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {
+        "queryShape": {
+          "value": null,
+          "status": "open",
+          "source": {
+            "type": "none",
+            "text": ""
+          },
+          "confirmed_by": null,
+          "confirmed_at": null
+        }
+      }
+    },
+    {
+      "id": "CAP-11.1",
+      "item": "CAP-11",
+      "group": "CAP",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "Local single-user practice app with no deployment; platform-scale capacity and numeric performance targets are out of scope.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "B+E",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "CAP-12.1",
+      "item": "CAP-12",
+      "group": "CAP",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "forecast",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "Local single-user practice app with no deployment; platform-scale capacity and numeric performance targets are out of scope.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "B+E",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "REL-01.1",
+      "item": "REL-01",
+      "group": "REL",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": "%",
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "Habiba confirmed this is a local practice app with no deployment; recovery, hosted availability, and restore objectives are out of scope.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "B",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "REL-02.1",
+      "item": "REL-02",
+      "group": "REL",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "Habiba confirmed this is a local practice app with no deployment; recovery, hosted availability, and restore objectives are out of scope.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "B",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "REL-03.1",
+      "item": "REL-03",
+      "group": "REL",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": "s",
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "Habiba confirmed this is a local practice app with no deployment; recovery, hosted availability, and restore objectives are out of scope.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "B",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "REL-04.1",
+      "item": "REL-04",
+      "group": "REL",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": "s",
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "Habiba confirmed this is a local practice app with no deployment; recovery, hosted availability, and restore objectives are out of scope.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "B+D",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "REL-05.1",
+      "item": "REL-05",
+      "group": "REL",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "Habiba confirmed this is a local practice app with no deployment; recovery, hosted availability, and restore objectives are out of scope.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "B+Ops",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "REL-06.1",
+      "item": "REL-06",
+      "group": "REL",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "Habiba confirmed this is a local practice app with no deployment; recovery, hosted availability, and restore objectives are out of scope.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "B",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "REL-07.1",
+      "item": "REL-07",
+      "group": "REL",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "Habiba confirmed this is a local practice app with no deployment; recovery, hosted availability, and restore objectives are out of scope.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "B+Ops",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "REL-08.1",
+      "item": "REL-08",
+      "group": "REL",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "Habiba confirmed this is a local practice app with no deployment; recovery, hosted availability, and restore objectives are out of scope.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "B+Ops",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "REL-09.1",
+      "item": "REL-09",
+      "group": "REL",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "Habiba confirmed this is a local practice app with no deployment; recovery, hosted availability, and restore objectives are out of scope.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "B+Ops",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "REL-10.1",
+      "item": "REL-10",
+      "group": "REL",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": "During normal local operation, saved book details, statuses, and ratings must remain correct. Loss of the local data is acceptable and no recovery commitment is made.",
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "confirmed",
+      "na_reason": null,
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "B+E",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": "Habiba",
+      "confirmed_at": "2026-12-08T14:57:50.051Z",
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "DAT-01.1",
+      "item": "DAT-01",
+      "group": "DAT",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": "The Book Owner maintains one personal list of books. Each book has a title, optional author recorded as NA when omitted, reading status, and optional rating from 1 to 5 after finishing.",
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "confirmed",
+      "na_reason": null,
+      "source": {
+        "type": "brd",
+        "text": "BRD: READING 03"
+      },
+      "owner": "D+B",
+      "owner_name": null,
+      "due": null,
+      "evidence": "Personal Book List, Reading Status, and Rating definitions.",
+      "confirmed_by": "Habiba",
+      "confirmed_at": "2026-12-08T14:54:13.534Z",
+      "proposal": null,
+      "factors": {
+        "storeKind": {
+          "value": "relational",
+          "status": "confirmed",
+          "source": {
+            "type": "answer",
+            "text": "Answer: Habiba, 2026-12-08"
+          },
+          "confirmed_by": "Habiba",
+          "confirmed_at": "2026-12-08T15:14:36.465Z"
+        }
+      }
+    },
+    {
+      "id": "DAT-02.1",
+      "item": "DAT-02",
+      "group": "DAT",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": "GB/day",
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "forecast",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "No storage sizing or growth forecast is needed for a local practice app; no capacity plan is in scope.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "D+B",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {
+        "storedKB": {
+          "value": null,
+          "status": "open",
+          "source": {
+            "type": "none",
+            "text": ""
+          },
+          "confirmed_by": null,
+          "confirmed_at": null
+        },
+        "initialGB": {
+          "value": null,
+          "status": "open",
+          "source": {
+            "type": "none",
+            "text": ""
+          },
+          "confirmed_by": null,
+          "confirmed_at": null
+        },
+        "retentionDays": {
+          "value": null,
+          "status": "open",
+          "source": {
+            "type": "none",
+            "text": ""
+          },
+          "confirmed_by": null,
+          "confirmed_at": null
+        },
+        "indexFactor": {
+          "value": 1.4,
+          "status": "estimated",
+          "source": {
+            "type": "default",
+            "text": "Default: policy appendix v1"
+          },
+          "confirmed_by": null,
+          "confirmed_at": null
+        },
+        "copies": {
+          "value": 2,
+          "status": "estimated",
+          "source": {
+            "type": "default",
+            "text": "Default: policy appendix v1"
+          },
+          "confirmed_by": null,
+          "confirmed_at": null
+        }
+      }
+    },
+    {
+      "id": "DAT-03.1",
+      "item": "DAT-03",
+      "group": "DAT",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": "sensitive",
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "hard",
+      "verification": null,
+      "status": "confirmed",
+      "na_reason": null,
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "D+Sec",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": "Habiba",
+      "confirmed_at": "2026-12-08T14:55:18.590Z",
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "DAT-04.1",
+      "item": "DAT-04",
+      "group": "DAT",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": "no",
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "hard",
+      "verification": null,
+      "status": "confirmed",
+      "na_reason": null,
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "D+Legal",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": "Habiba",
+      "confirmed_at": "2026-12-08T14:54:13.534Z",
+      "proposal": null,
+      "factors": {
+        "primaryLocation": {
+          "value": null,
+          "status": "open",
+          "source": {
+            "type": "none",
+            "text": ""
+          },
+          "confirmed_by": null,
+          "confirmed_at": null
+        },
+        "recoveryLocation": {
+          "value": null,
+          "status": "open",
+          "source": {
+            "type": "none",
+            "text": ""
+          },
+          "confirmed_by": null,
+          "confirmed_at": null
+        }
+      }
+    },
+    {
+      "id": "DAT-05.1",
+      "item": "DAT-05",
+      "group": "DAT",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": "strong",
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "confirmed",
+      "na_reason": null,
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "B+D",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": "Habiba",
+      "confirmed_at": "2026-12-08T15:12:10.386Z",
+      "proposal": null,
+      "factors": {
+        "transactionNeed": {
+          "value": null,
+          "status": "open",
+          "source": {
+            "type": "none",
+            "text": ""
+          },
+          "confirmed_by": null,
+          "confirmed_at": null
+        }
+      }
+    },
+    {
+      "id": "DAT-06.1",
+      "item": "DAT-06",
+      "group": "DAT",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": "Retain each book until the owner removes it or resets the local list; no automatic expiry or legal archive.",
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "hard",
+      "verification": null,
+      "status": "confirmed",
+      "na_reason": null,
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "D",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": "Habiba",
+      "confirmed_at": "2026-12-08T14:55:55.564Z",
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "DAT-07.1",
+      "item": "DAT-07",
+      "group": "DAT",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": "single",
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "confirmed",
+      "na_reason": null,
+      "source": {
+        "type": "brd",
+        "text": "BRD: READING 02"
+      },
+      "owner": "B+D",
+      "owner_name": null,
+      "due": null,
+      "evidence": "One owner; accounts and sharing are not needed.",
+      "confirmed_by": "Habiba",
+      "confirmed_at": "2026-12-08T14:54:13.534Z",
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "DAT-08.1",
+      "item": "DAT-08",
+      "group": "DAT",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "No reporting, analytics, batch export, or reconciliation use case is in the BRD.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "B+D",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "DAT-09.1",
+      "item": "DAT-09",
+      "group": "DAT",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "No backup or restore is required; Habiba accepts rebuilding the list if local data is lost.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "D+Ops",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "SEC-01.1",
+      "item": "SEC-01",
+      "group": "SEC",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "hard",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "Habiba confirmed dedicated security requirements are out of scope for the local practice app.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "Sec+D",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "SEC-02.1",
+      "item": "SEC-02",
+      "group": "SEC",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "Habiba confirmed dedicated security requirements are out of scope for the local practice app.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "B+Sec",
+      "owner_name": null,
+      "due": null,
+      "evidence": "The sole persona is the Book Owner; accounts are out of scope.",
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "SEC-03.1",
+      "item": "SEC-03",
+      "group": "SEC",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "Habiba confirmed dedicated security requirements are out of scope for the local practice app.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "Sec",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "SEC-04.1",
+      "item": "SEC-04",
+      "group": "SEC",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "hard",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "Habiba confirmed dedicated security requirements are out of scope for the local practice app.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "Sec+D",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "SEC-05.1",
+      "item": "SEC-05",
+      "group": "SEC",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "Habiba confirmed dedicated security requirements are out of scope for the local practice app.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "D+Sec",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "SEC-06.1",
+      "item": "SEC-06",
+      "group": "SEC",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "Habiba confirmed dedicated security requirements are out of scope for the local practice app.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "Sec+Ops",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "SEC-07.1",
+      "item": "SEC-07",
+      "group": "SEC",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "Habiba confirmed dedicated security requirements are out of scope for the local practice app.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "Sec",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "SEC-08.1",
+      "item": "SEC-08",
+      "group": "SEC",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "Habiba confirmed dedicated security requirements are out of scope for the local practice app.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "B+Sec",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "INT-01.1",
+      "item": "INT-01",
+      "group": "INT",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "No external integrations are in scope; the BRD lists none.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "B+E",
+      "owner_name": null,
+      "due": null,
+      "evidence": "The Integrations section says none apply for this release.",
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "INT-02.1",
+      "item": "INT-02",
+      "group": "INT",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "No external integrations are in scope; the BRD lists none.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "B+E",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "INT-03.1",
+      "item": "INT-03",
+      "group": "INT",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "No external integrations are in scope; the BRD lists none.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "B+E",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "INT-04.1",
+      "item": "INT-04",
+      "group": "INT",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "No external integrations are in scope; the BRD lists none.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "B+E",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "INT-05.1",
+      "item": "INT-05",
+      "group": "INT",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "No external integrations are in scope; the BRD lists none.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "B+E",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "INT-06.1",
+      "item": "INT-06",
+      "group": "INT",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "No external integrations are in scope; the BRD lists none.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "E+Sec",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "INT-07.1",
+      "item": "INT-07",
+      "group": "INT",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "No external integrations are in scope; the BRD lists none.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "B+E",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "INT-08.1",
+      "item": "INT-08",
+      "group": "INT",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "No external integrations are in scope; the BRD lists none.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "E",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {
+        "cidrPrefix": {
+          "value": null,
+          "status": "open",
+          "source": {
+            "type": "none",
+            "text": ""
+          },
+          "confirmed_by": null,
+          "confirmed_at": null
+        }
+      }
+    },
+    {
+      "id": "INT-09.1",
+      "item": "INT-09",
+      "group": "INT",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "No external integrations are in scope; the BRD lists none.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "B+E",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "OPS-01.1",
+      "item": "OPS-01",
+      "group": "OPS",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "Hosted operations are out of scope because no deployment is planned.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "B+Ops",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "OPS-02.1",
+      "item": "OPS-02",
+      "group": "OPS",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "Hosted operations are out of scope because no deployment is planned.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "Ops+E",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "OPS-03.1",
+      "item": "OPS-03",
+      "group": "OPS",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "Hosted operations are out of scope because no deployment is planned.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "B+Ops",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "OPS-04.1",
+      "item": "OPS-04",
+      "group": "OPS",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "assumption",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "Hosted operations are out of scope because no deployment is planned.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "Ops",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "OPS-05.1",
+      "item": "OPS-05",
+      "group": "OPS",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "Hosted operations are out of scope because no deployment is planned.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "Ops",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "OPS-06.1",
+      "item": "OPS-06",
+      "group": "OPS",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "Hosted operations are out of scope because no deployment is planned.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "B+Ops",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "OPS-07.1",
+      "item": "OPS-07",
+      "group": "OPS",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "Hosted operations are out of scope because no deployment is planned.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "B+Ops",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "OPS-08.1",
+      "item": "OPS-08",
+      "group": "OPS",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "Hosted operations are out of scope because no deployment is planned.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "B+Ops",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "ECO-01.1",
+      "item": "ECO-01",
+      "group": "ECO",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "No deployment, procurement, or commercial operation is planned for this local practice app.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "B+Fin",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {
+        "budgetPressure": {
+          "value": null,
+          "status": "open",
+          "source": {
+            "type": "none",
+            "text": ""
+          },
+          "confirmed_by": null,
+          "confirmed_at": null
+        }
+      }
+    },
+    {
+      "id": "ECO-02.1",
+      "item": "ECO-02",
+      "group": "ECO",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "No deployment, procurement, or commercial operation is planned for this local practice app.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "B+Fin",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "ECO-03.1",
+      "item": "ECO-03",
+      "group": "ECO",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "No deployment, procurement, or commercial operation is planned for this local practice app.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "B+Fin",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "ECO-04.1",
+      "item": "ECO-04",
+      "group": "ECO",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "No deployment, procurement, or commercial operation is planned for this local practice app.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "B",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "ECO-05.1",
+      "item": "ECO-05",
+      "group": "ECO",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "No deployment, procurement, or commercial operation is planned for this local practice app.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "B+Fin",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {}
+    },
+    {
+      "id": "ECO-06.1",
+      "item": "ECO-06",
+      "group": "ECO",
+      "n": 1,
+      "primary": true,
+      "label": null,
+      "scope": null,
+      "workload": null,
+      "value": null,
+      "unit": null,
+      "window": null,
+      "measured_at": null,
+      "priority": null,
+      "kind": "target",
+      "verification": null,
+      "status": "not_applicable",
+      "na_reason": "No deployment, procurement, or commercial operation is planned for this local practice app.",
+      "source": {
+        "type": "answer",
+        "text": "Answer: Habiba, 2026-12-08"
+      },
+      "owner": "B+Fin",
+      "owner_name": null,
+      "due": null,
+      "evidence": null,
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "proposal": null,
+      "factors": {}
+    }
+  ],
+  "calculations": [
+    {
+      "id": "CALC-01",
+      "rule_id": "CALC-01",
+      "rule_version": "3.0.0",
+      "label": "Average business TPS",
+      "formula": "daily_transactions / 86400",
+      "substitution": "TBD / 86400",
+      "row_ids": [
+        "CAP-01"
+      ],
+      "output": {
+        "value": null,
+        "unit": "txn/s"
+      },
+      "status": "open",
+      "limitations": "Daily average is not peak or burst demand."
+    },
+    {
+      "id": "CALC-02",
+      "rule_id": "CALC-02",
+      "rule_version": "3.0.0",
+      "label": "Peak business TPS",
+      "formula": "average_TPS × peak_factor",
+      "substitution": "TBD × TBD",
+      "row_ids": [
+        "CAP-01",
+        "CAP-04"
+      ],
+      "output": {
+        "value": null,
+        "unit": "txn/s"
+      },
+      "status": "open",
+      "limitations": "Peak multiplier requires measured demand curve or agreed forecast."
+    },
+    {
+      "id": "CALC-03",
+      "rule_id": "CALC-03",
+      "rule_version": "3.0.0",
+      "label": "Peak API RPS",
+      "formula": "peak_TPS × calls_per_txn × request_amplification",
+      "substitution": "TBD × 3 × 1.1",
+      "row_ids": [
+        "CAP-01",
+        "CAP-04"
+      ],
+      "output": {
+        "value": null,
+        "unit": "req/s"
+      },
+      "status": "open",
+      "limitations": "API calls, event fanout and retries must not be double-counted."
+    },
+    {
+      "id": "CALC-04",
+      "rule_id": "CALC-04",
+      "rule_version": "3.0.0",
+      "label": "Headroom throughput budget",
+      "formula": "peak_API_RPS / utilization_fraction",
+      "substitution": "TBD / 0.65",
+      "row_ids": [
+        "CAP-01",
+        "CAP-07"
+      ],
+      "output": {
+        "value": null,
+        "unit": "req/s"
+      },
+      "status": "open",
+      "limitations": "Throughput envelope, not number of nodes. Requires P99 load tests."
+    },
+    {
+      "id": "CALC-05",
+      "rule_id": "CALC-05",
+      "rule_version": "3.0.0",
+      "label": "Mean requests in flight",
+      "formula": "peak_API_RPS × mean_latency_ms / 1000",
+      "substitution": "TBD × 120 / 1000",
+      "row_ids": [
+        "CAP-07"
+      ],
+      "output": {
+        "value": null,
+        "unit": "requests"
+      },
+      "status": "open",
+      "limitations": "Little’s Law uses mean latency, not P99 or logged-in users."
+    },
+    {
+      "id": "CALC-06",
+      "rule_id": "CALC-06",
+      "rule_version": "3.0.0",
+      "label": "Peak inbound network",
+      "formula": "peak_RPS × request_KB × 8 / 1000 × overhead",
+      "substitution": "TBD × TBD × 8 / 1000 × 1.2",
+      "row_ids": [
+        "CAP-01",
+        "INT-08"
+      ],
+      "output": {
+        "value": null,
+        "unit": "Mbps"
+      },
+      "status": "open",
+      "limitations": "One selected network boundary; excludes replication/east-west flows."
+    },
+    {
+      "id": "CALC-07",
+      "rule_id": "CALC-07",
+      "rule_version": "3.0.0",
+      "label": "Peak outbound network",
+      "formula": "peak_RPS × response_KB × 8 / 1000 × overhead",
+      "substitution": "TBD × TBD × 8 / 1000 × 1.2",
+      "row_ids": [
+        "CAP-01",
+        "INT-08"
+      ],
+      "output": {
+        "value": null,
+        "unit": "Mbps"
+      },
+      "status": "open",
+      "limitations": "Directional egress is not a separate guaranteed link rating."
+    },
+    {
+      "id": "CALC-08",
+      "rule_id": "CALC-08",
+      "rule_version": "3.0.0",
+      "label": "Combined modeled boundary traffic",
+      "formula": "inbound_Mbps + outbound_Mbps",
+      "substitution": "TBD + TBD",
+      "row_ids": [
+        "INT-08"
+      ],
+      "output": {
+        "value": null,
+        "unit": "Mbps"
+      },
+      "status": "open",
+      "limitations": "Sum of directional traffic; not a physical link-speed requirement."
+    },
+    {
+      "id": "CALC-09",
+      "rule_id": "CALC-09",
+      "rule_version": "3.0.0",
+      "label": "Daily API payload transfer",
+      "formula": "avg_API_RPS × 86400 × (request_KB + response_KB) / 1e6",
+      "substitution": "TBD × 86400 × (TBD + TBD) / 1e6",
+      "row_ids": [
+        "CAP-01"
+      ],
+      "output": {
+        "value": null,
+        "unit": "GB/day"
+      },
+      "status": "open",
+      "limitations": "Decimal GB; excludes internal and replication traffic."
+    },
+    {
+      "id": "CALC-10",
+      "rule_id": "CALC-10",
+      "rule_version": "3.0.0",
+      "label": "New logical data per day",
+      "formula": "daily_txn × stored_KB_per_txn / 1e6",
+      "substitution": "TBD × TBD / 1e6",
+      "row_ids": [
+        "DAT-01"
+      ],
+      "output": {
+        "value": null,
+        "unit": "GB/day"
+      },
+      "status": "open",
+      "limitations": "Assumes every transaction contributes its stated logical size."
+    },
+    {
+      "id": "CALC-11",
+      "rule_id": "CALC-11",
+      "rule_version": "3.0.0",
+      "label": "Retained logical data",
+      "formula": "starting_GB + daily_new_GB × retention_days",
+      "substitution": "TBD + TBD × TBD",
+      "row_ids": [
+        "DAT-01"
+      ],
+      "output": {
+        "value": null,
+        "unit": "GB"
+      },
+      "status": "open",
+      "limitations": "Steady-state simplified model; excludes historical growth and erasure."
+    },
+    {
+      "id": "CALC-12",
+      "rule_id": "CALC-12",
+      "rule_version": "3.0.0",
+      "label": "Planning storage footprint",
+      "formula": "logical_GB × index_factor × modeled_copies",
+      "substitution": "TBD × 1.4 × 2",
+      "row_ids": [
+        "DAT-01"
+      ],
+      "output": {
+        "value": null,
+        "unit": "GB"
+      },
+      "status": "open",
+      "limitations": "Provider redundancy, snapshots, WAL, logs and backups are not fully modeled."
+    },
+    {
+      "id": "CALC-13",
+      "rule_id": "CALC-13",
+      "rule_version": "3.0.0",
+      "label": "30-day downtime budget",
+      "formula": "(1 − availability_pct/100) × 30 × 86400",
+      "substitution": "(1 − TBD / 100) × 2592000",
+      "row_ids": [
+        "REL-01"
+      ],
+      "output": {
+        "value": null,
+        "unit": "s"
+      },
+      "status": "open",
+      "limitations": "Calendar-time assumption; SLA exclusions may differ."
+    },
+    {
+      "id": "CALC-14",
+      "rule_id": "CALC-14",
+      "rule_version": "3.0.0",
+      "label": "Annual downtime budget",
+      "formula": "(1 − availability_pct/100) × 365 × 86400",
+      "substitution": "(1 − TBD / 100) × 31536000",
+      "row_ids": [
+        "REL-01"
+      ],
+      "output": {
+        "value": null,
+        "unit": "s"
+      },
+      "status": "open",
+      "limitations": "SLO downtime budget is not an outage-specific RTO."
+    },
+    {
+      "id": "CALC-15",
+      "rule_id": "CALC-15",
+      "rule_version": "3.0.0",
+      "label": "Hypothetical RPO exposure",
+      "formula": "peak_TPS × RPO_seconds",
+      "substitution": "TBD × TBD",
+      "row_ids": [
+        "REL-04",
+        "CAP-01"
+      ],
+      "output": {
+        "value": null,
+        "unit": "txns"
+      },
+      "status": "open",
+      "limitations": "Potential exposure if peak persisted; not the number of lost committed writes."
+    },
+    {
+      "id": "CALC-16",
+      "rule_id": "CALC-16",
+      "rule_version": "3.0.0",
+      "label": "One-year projected peak API RPS",
+      "formula": "peak_RPS × (1 + growth_pct/100)",
+      "substitution": "TBD × (1 + TBD / 100)",
+      "row_ids": [
+        "CAP-05"
+      ],
+      "output": {
+        "value": null,
+        "unit": "req/s"
+      },
+      "status": "open",
+      "limitations": "Simple uniform growth scenario; not an adopted business forecast."
+    },
+    {
+      "id": "CALC-17",
+      "rule_id": "CALC-17",
+      "rule_version": "3.0.0",
+      "label": "Ideal migration bulk transfer",
+      "formula": "migration_GB × 8000 / (effective_Mbps × 3600)",
+      "substitution": "TBD × 8000 / (TBD × 3600)",
+      "row_ids": [],
+      "output": {
+        "value": null,
+        "unit": "hours"
+      },
+      "status": "open",
+      "limitations": "Only bulk-copy lower bound: excludes transform, CDC, verification and rollback."
+    },
+    {
+      "id": "CALC-18",
+      "rule_id": "CALC-18",
+      "rule_version": "3.0.0",
+      "label": "Proposed address block count",
+      "formula": "2 ^ (32 − prefix)",
+      "substitution": "2 ^ (32 − TBD)",
+      "row_ids": [
+        "INT-08"
+      ],
+      "output": {
+        "value": null,
+        "unit": "IPv4 addresses"
+      },
+      "status": "open",
+      "limitations": "Planning block only; no CIDR allocation. Per-provider reserved subnet addresses and IPAM need confirmation."
+    },
+    {
+      "id": "CALC-19",
+      "rule_id": "CALC-19",
+      "rule_version": "3.0.0",
+      "label": "Estimated business read TPS",
+      "formula": "peak_business_TPS × read_percent / 100",
+      "substitution": "TBD × TBD / 100",
+      "row_ids": [
+        "CAP-01",
+        "DAT-01"
+      ],
+      "output": {
+        "value": null,
+        "unit": "reads/s"
+      },
+      "status": "open",
+      "limitations": "Assumes read fraction applies to business transactions; not DB query rate."
+    },
+    {
+      "id": "CALC-20",
+      "rule_id": "CALC-20",
+      "rule_version": "3.0.0",
+      "label": "Estimated business write TPS",
+      "formula": "peak_business_TPS × (100 − read_percent) / 100",
+      "substitution": "TBD × (100 − TBD) / 100",
+      "row_ids": [
+        "CAP-01",
+        "DAT-01"
+      ],
+      "output": {
+        "value": null,
+        "unit": "writes/s"
+      },
+      "status": "open",
+      "limitations": "Business operations do not map one-to-one to physical DB writes."
+    }
+  ],
+  "architecture": {
+    "patterns": [
+      {
+        "id": "PAT-TOPO-001",
+        "name": "Single fault zone (candidate only)",
+        "status": "proposed",
+        "row_ids": [
+          "REL-01",
+          "REL-05"
+        ],
+        "rationale": "Candidate only: the topology every failure scope needs, or the decided override; validate it against each failure scope and its evidence."
+      },
+      {
+        "id": "PAT-DATA-001",
+        "name": "Relational transactional store",
+        "status": "proposed",
+        "row_ids": [
+          "DAT-01",
+          "DAT-05"
+        ],
+        "rationale": "Assess commit durability, replication semantics, and failover data correctness explicitly."
+      }
+    ],
+    "components": [
+      {
+        "id": "NODE-CLIENT",
+        "name": "Consumers",
+        "kind": "actor_boundary",
+        "placement": "External boundary",
+        "status": "proposed",
+        "row_ids": []
+      },
+      {
+        "id": "NODE-DNS",
+        "name": "Routing & health checks",
+        "kind": "edge",
+        "placement": "Shared entry point",
+        "status": "proposed",
+        "row_ids": []
+      },
+      {
+        "id": "NODE-EDGE",
+        "name": "DMZ ingress / L7 LB",
+        "kind": "edge",
+        "placement": "Primary site · location TBD",
+        "status": "proposed",
+        "row_ids": []
+      },
+      {
+        "id": "NODE-APP-A",
+        "name": "Application tier",
+        "kind": "compute",
+        "placement": "Fault zone / rack A",
+        "status": "proposed",
+        "row_ids": [
+          "CAP-01",
+          "CAP-07"
+        ]
+      },
+      {
+        "id": "NODE-DB-PRIMARY",
+        "name": "Relational transactional store",
+        "kind": "database",
+        "placement": "Fault zone / rack A",
+        "status": "proposed",
+        "row_ids": [
+          "DAT-01",
+          "REL-04"
+        ]
+      },
+      {
+        "id": "NODE-BACKUP",
+        "name": "Backups / restore points",
+        "kind": "storage",
+        "placement": "Primary site · location TBD",
+        "status": "proposed",
+        "row_ids": [
+          "REL-04"
+        ]
+      },
+      {
+        "id": "NODE-DR-SCOPE",
+        "name": "Backup / broader DR scope TBD",
+        "kind": "other",
+        "placement": "Recovery scope: unknown",
+        "status": "proposed",
+        "row_ids": [
+          "REL-03"
+        ]
+      },
+      {
+        "id": "NODE-N-CLIENT",
+        "name": "Clients / access TBD",
+        "kind": "actor_boundary",
+        "placement": "Outside target",
+        "status": "proposed",
+        "row_ids": []
+      },
+      {
+        "id": "NODE-N-DNS",
+        "name": "DNS / traffic direction",
+        "kind": "edge",
+        "placement": "Shared control plane",
+        "status": "proposed",
+        "row_ids": []
+      },
+      {
+        "id": "NODE-N-ENTRY",
+        "name": "Ingress trust boundary TBD",
+        "kind": "security",
+        "placement": "Trust edge",
+        "status": "proposed",
+        "row_ids": []
+      },
+      {
+        "id": "NODE-N-PERIMETER",
+        "name": "Perimeter / connectivity TBD",
+        "kind": "network",
+        "placement": "Primary data center / site",
+        "status": "proposed",
+        "row_ids": []
+      },
+      {
+        "id": "NODE-N-LB",
+        "name": "Load-balancer / ingress TBD",
+        "kind": "edge",
+        "placement": "Primary data center / site",
+        "status": "proposed",
+        "row_ids": []
+      },
+      {
+        "id": "NODE-N-APP-A",
+        "name": "Private application tier A",
+        "kind": "compute",
+        "placement": "Rack / isolated zone A",
+        "status": "proposed",
+        "row_ids": []
+      },
+      {
+        "id": "NODE-N-DB-A",
+        "name": "Restricted data access A",
+        "kind": "database",
+        "placement": "Rack / isolated zone A",
+        "status": "proposed",
+        "row_ids": []
+      },
+      {
+        "id": "NODE-N-EGRESS",
+        "name": "Controlled outbound firewall",
+        "kind": "network",
+        "placement": "Primary data center / site",
+        "status": "proposed",
+        "row_ids": []
+      },
+      {
+        "id": "NODE-N-SERVICE",
+        "name": "Private service endpoint",
+        "kind": "network",
+        "placement": "Primary data center / site",
+        "status": "proposed",
+        "row_ids": []
+      },
+      {
+        "id": "NODE-D-OBS",
+        "name": "Detect / declare incident",
+        "kind": "security",
+        "placement": "Recovery procedure",
+        "status": "proposed",
+        "row_ids": []
+      },
+      {
+        "id": "NODE-D-TRAFFIC",
+        "name": "Traffic switching",
+        "kind": "edge",
+        "placement": "Recovery procedure",
+        "status": "proposed",
+        "row_ids": []
+      },
+      {
+        "id": "NODE-D-APP",
+        "name": "Primary application",
+        "kind": "compute",
+        "placement": "Primary site · location TBD",
+        "status": "proposed",
+        "row_ids": []
+      },
+      {
+        "id": "NODE-D-DB",
+        "name": "Primary committed data",
+        "kind": "database",
+        "placement": "Primary site · location TBD",
+        "status": "proposed",
+        "row_ids": []
+      },
+      {
+        "id": "NODE-D-BACKUP",
+        "name": "Protected recovery points",
+        "kind": "storage",
+        "placement": "Primary site · location TBD",
+        "status": "proposed",
+        "row_ids": []
+      },
+      {
+        "id": "NODE-D-RECAPP",
+        "name": "Recovery app TBD",
+        "kind": "other",
+        "placement": "Secondary site TBD",
+        "status": "proposed",
+        "row_ids": []
+      },
+      {
+        "id": "NODE-D-RECDB",
+        "name": "Recovery copy / restore",
+        "kind": "database",
+        "placement": "Secondary site TBD",
+        "status": "proposed",
+        "row_ids": []
+      },
+      {
+        "id": "NODE-D-VERIFY",
+        "name": "Business service verification",
+        "kind": "security",
+        "placement": "Secondary site TBD",
+        "status": "proposed",
+        "row_ids": []
+      },
+      {
+        "id": "NODE-DF-INPUT",
+        "name": "Input / caller",
+        "kind": "actor_boundary",
+        "placement": "Primary site · location TBD",
+        "status": "proposed",
+        "row_ids": []
+      },
+      {
+        "id": "NODE-DF-APP",
+        "name": "Application services",
+        "kind": "compute",
+        "placement": "Primary site · location TBD",
+        "status": "proposed",
+        "row_ids": []
+      },
+      {
+        "id": "NODE-DF-DB",
+        "name": "Authoritative data workload",
+        "kind": "database",
+        "placement": "Primary site · location TBD",
+        "status": "proposed",
+        "row_ids": []
+      },
+      {
+        "id": "NODE-DF-BACK",
+        "name": "Backup / archive",
+        "kind": "storage",
+        "placement": "Primary site · location TBD",
+        "status": "proposed",
+        "row_ids": []
+      },
+      {
+        "id": "NODE-S-CALLER",
+        "name": "Client / partner",
+        "kind": "actor_boundary",
+        "placement": "Primary site · location TBD",
+        "status": "proposed",
+        "row_ids": []
+      },
+      {
+        "id": "NODE-S-WAF",
+        "name": "Ingress security control",
+        "kind": "security",
+        "placement": "Primary site · location TBD",
+        "status": "proposed",
+        "row_ids": []
+      },
+      {
+        "id": "NODE-S-IAM",
+        "name": "IAM / key authority",
+        "kind": "security",
+        "placement": "Primary site · location TBD",
+        "status": "proposed",
+        "row_ids": []
+      },
+      {
+        "id": "NODE-S-DB",
+        "name": "Protected data",
+        "kind": "database",
+        "placement": "Primary site · location TBD",
+        "status": "proposed",
+        "row_ids": []
+      }
+    ],
+    "connections": [
+      {
+        "id": "EDGE-E-I-01",
+        "from": "NODE-CLIENT",
+        "to": "NODE-DNS",
+        "relationship": "request",
+        "direction": "unidirectional",
+        "notes": "request",
+        "status": "proposed",
+        "row_ids": [
+          "INT-08"
+        ]
+      },
+      {
+        "id": "EDGE-E-I-02",
+        "from": "NODE-DNS",
+        "to": "NODE-EDGE",
+        "relationship": "request",
+        "direction": "unidirectional",
+        "notes": "route",
+        "status": "proposed",
+        "row_ids": [
+          "INT-08"
+        ]
+      },
+      {
+        "id": "EDGE-E-I-03",
+        "from": "NODE-EDGE",
+        "to": "NODE-APP-A",
+        "relationship": "request",
+        "direction": "unidirectional",
+        "notes": "traffic",
+        "status": "proposed",
+        "row_ids": [
+          "INT-08"
+        ]
+      },
+      {
+        "id": "EDGE-E-I-04",
+        "from": "NODE-APP-A",
+        "to": "NODE-DB-PRIMARY",
+        "relationship": "request",
+        "direction": "unidirectional",
+        "notes": "reads/writes",
+        "status": "proposed",
+        "row_ids": [
+          "INT-08"
+        ]
+      },
+      {
+        "id": "EDGE-E-I-05",
+        "from": "NODE-DB-PRIMARY",
+        "to": "NODE-BACKUP",
+        "relationship": "other",
+        "direction": "unidirectional",
+        "notes": "backup",
+        "status": "proposed",
+        "row_ids": [
+          "INT-08"
+        ]
+      },
+      {
+        "id": "EDGE-E-I-10",
+        "from": "NODE-BACKUP",
+        "to": "NODE-DR-SCOPE",
+        "relationship": "other",
+        "direction": "unidirectional",
+        "notes": "recover",
+        "status": "proposed",
+        "row_ids": [
+          "INT-08"
+        ]
+      },
+      {
+        "id": "EDGE-E-N-01",
+        "from": "NODE-N-CLIENT",
+        "to": "NODE-N-DNS",
+        "relationship": "request",
+        "direction": "unidirectional",
+        "notes": "DNS / access",
+        "status": "proposed",
+        "row_ids": [
+          "INT-08"
+        ]
+      },
+      {
+        "id": "EDGE-E-N-02",
+        "from": "NODE-N-DNS",
+        "to": "NODE-N-ENTRY",
+        "relationship": "request",
+        "direction": "unidirectional",
+        "notes": "request policy",
+        "status": "proposed",
+        "row_ids": [
+          "INT-08"
+        ]
+      },
+      {
+        "id": "EDGE-E-N-03",
+        "from": "NODE-N-ENTRY",
+        "to": "NODE-N-LB",
+        "relationship": "request",
+        "direction": "unidirectional",
+        "notes": "front-end request",
+        "status": "proposed",
+        "row_ids": [
+          "INT-08"
+        ]
+      },
+      {
+        "id": "EDGE-E-N-04",
+        "from": "NODE-N-LB",
+        "to": "NODE-N-APP-A",
+        "relationship": "request",
+        "direction": "unidirectional",
+        "notes": "L7/private app",
+        "status": "proposed",
+        "row_ids": [
+          "INT-08"
+        ]
+      },
+      {
+        "id": "EDGE-E-N-05",
+        "from": "NODE-N-APP-A",
+        "to": "NODE-N-DB-A",
+        "relationship": "request",
+        "direction": "unidirectional",
+        "notes": "restricted DB",
+        "status": "proposed",
+        "row_ids": [
+          "INT-08"
+        ]
+      },
+      {
+        "id": "EDGE-E-N-06",
+        "from": "NODE-N-APP-A",
+        "to": "NODE-N-EGRESS",
+        "relationship": "request",
+        "direction": "unidirectional",
+        "notes": "outbound candidate",
+        "status": "proposed",
+        "row_ids": [
+          "INT-08"
+        ]
+      },
+      {
+        "id": "EDGE-E-N-07",
+        "from": "NODE-N-APP-A",
+        "to": "NODE-N-SERVICE",
+        "relationship": "request",
+        "direction": "unidirectional",
+        "notes": "private service",
+        "status": "proposed",
+        "row_ids": [
+          "INT-08"
+        ]
+      },
+      {
+        "id": "EDGE-E-N-08",
+        "from": "NODE-N-EGRESS",
+        "to": "NODE-N-PERIMETER",
+        "relationship": "request",
+        "direction": "unidirectional",
+        "notes": "egress route",
+        "status": "proposed",
+        "row_ids": [
+          "INT-08"
+        ]
+      },
+      {
+        "id": "EDGE-E-D-01",
+        "from": "NODE-D-OBS",
+        "to": "NODE-D-TRAFFIC",
+        "relationship": "request",
+        "direction": "unidirectional",
+        "notes": "authorize",
+        "status": "proposed",
+        "row_ids": [
+          "INT-08"
+        ]
+      },
+      {
+        "id": "EDGE-E-D-02",
+        "from": "NODE-D-APP",
+        "to": "NODE-D-DB",
+        "relationship": "request",
+        "direction": "unidirectional",
+        "notes": "writes",
+        "status": "proposed",
+        "row_ids": [
+          "INT-08"
+        ]
+      },
+      {
+        "id": "EDGE-E-D-03",
+        "from": "NODE-D-DB",
+        "to": "NODE-D-BACKUP",
+        "relationship": "other",
+        "direction": "unidirectional",
+        "notes": "protect",
+        "status": "proposed",
+        "row_ids": [
+          "INT-08"
+        ]
+      },
+      {
+        "id": "EDGE-E-D-04",
+        "from": "NODE-D-DB",
+        "to": "NODE-D-RECDB",
+        "relationship": "replication",
+        "direction": "unidirectional",
+        "notes": "replicate / restore",
+        "status": "proposed",
+        "row_ids": [
+          "INT-08"
+        ]
+      },
+      {
+        "id": "EDGE-E-D-05",
+        "from": "NODE-D-TRAFFIC",
+        "to": "NODE-D-RECAPP",
+        "relationship": "failover",
+        "direction": "unidirectional",
+        "notes": "reroute",
+        "status": "proposed",
+        "row_ids": [
+          "INT-08"
+        ]
+      },
+      {
+        "id": "EDGE-E-D-06",
+        "from": "NODE-D-RECDB",
+        "to": "NODE-D-RECAPP",
+        "relationship": "request",
+        "direction": "unidirectional",
+        "notes": "data ready",
+        "status": "proposed",
+        "row_ids": [
+          "INT-08"
+        ]
+      },
+      {
+        "id": "EDGE-E-D-07",
+        "from": "NODE-D-RECAPP",
+        "to": "NODE-D-VERIFY",
+        "relationship": "request",
+        "direction": "unidirectional",
+        "notes": "check",
+        "status": "proposed",
+        "row_ids": [
+          "INT-08"
+        ]
+      },
+      {
+        "id": "EDGE-DF-E1",
+        "from": "NODE-DF-INPUT",
+        "to": "NODE-DF-APP",
+        "relationship": "request",
+        "direction": "unidirectional",
+        "notes": "requests",
+        "status": "proposed",
+        "row_ids": [
+          "INT-08"
+        ]
+      },
+      {
+        "id": "EDGE-DF-E2",
+        "from": "NODE-DF-APP",
+        "to": "NODE-DF-DB",
+        "relationship": "request",
+        "direction": "unidirectional",
+        "notes": "transaction/data",
+        "status": "proposed",
+        "row_ids": [
+          "INT-08"
+        ]
+      },
+      {
+        "id": "EDGE-DF-E3",
+        "from": "NODE-DF-DB",
+        "to": "NODE-DF-BACK",
+        "relationship": "other",
+        "direction": "unidirectional",
+        "notes": "protect",
+        "status": "proposed",
+        "row_ids": [
+          "INT-08"
+        ]
+      },
+      {
+        "id": "EDGE-S-E1",
+        "from": "NODE-S-CALLER",
+        "to": "NODE-S-WAF",
+        "relationship": "request",
+        "direction": "unidirectional",
+        "notes": "authenticated request",
+        "status": "proposed",
+        "row_ids": [
+          "INT-08"
+        ]
+      },
+      {
+        "id": "EDGE-S-E2",
+        "from": "NODE-S-WAF",
+        "to": "NODE-S-DB",
+        "relationship": "request",
+        "direction": "unidirectional",
+        "notes": "authorized data path",
+        "status": "proposed",
+        "row_ids": [
+          "INT-08"
+        ]
+      },
+      {
+        "id": "EDGE-S-E3",
+        "from": "NODE-S-IAM",
+        "to": "NODE-S-DB",
+        "relationship": "request",
+        "direction": "unidirectional",
+        "notes": "key/permission",
+        "status": "proposed",
+        "row_ids": [
+          "INT-08"
+        ]
+      }
+    ]
+  },
+  "dr_scenarios": [],
+  "options": {
+    "horizon_months": null,
+    "weighted": false,
+    "flags": [
+      "UNWEIGHTED"
+    ],
+    "chosen_option": "OPT-01",
+    "list": [
+      {
+        "id": "OPT-01",
+        "name": "Single local workstation, one relational store, no remote recovery",
+        "hardPass": true,
+        "oneTime": null,
+        "monthly": null,
+        "tco": null,
+        "weighted": null,
+        "unknowns": [
+          "One-time cost (OPT-01.one_time)",
+          "Monthly cost (OPT-01.monthly)",
+          "TCO horizon in months (ECO-03)"
+        ],
+        "failures": [],
+        "calculations": [
+          {
+            "id": "CALC-21@OPT-01",
+            "rule_id": "CALC-21",
+            "rule_version": "3.0.0",
+            "label": "Option total cost of ownership",
+            "formula": "one_time_cost + horizon_months × monthly_cost",
+            "substitution": "TBD + TBD × TBD",
+            "row_ids": [],
+            "output": {
+              "value": null,
+              "unit": "currency units"
+            },
+            "status": "open",
+            "limitations": "Undiscounted: no discount rate, inflation or price change over the horizon; one-time and monthly costs come from a person."
+          },
+          {
+            "id": "CALC-22@OPT-01",
+            "rule_id": "CALC-22",
+            "rule_version": "3.0.0",
+            "label": "Option weighted score",
+            "formula": "sum(weight × score) / sum(weight)",
+            "substitution": "TBD / TBD",
+            "row_ids": [],
+            "output": {
+              "value": null,
+              "unit": "score (1 to 5)"
+            },
+            "status": "open",
+            "limitations": "Counts every criterion with an approved weight above 0, and each needs a score; an option is ranked only when every hard check passes."
+          }
+        ]
+      }
+    ]
+  },
+  "decisions": [
+    {
+      "id": "ADR-CAND-ARCH-01",
+      "topic": "Classification & hosting",
+      "candidate": "Route to GF-OP; migration is a separate overlay.",
+      "status": "proposed",
+      "level": "info",
+      "rationale": "change=greenfield; target=onprem; assessment: Route to GF-OP; migration is a separate overlay.",
+      "rule_ids": [
+        "ARCH-01"
+      ],
+      "row_ids": [
+        "HDR-07",
+        "HDR-08"
+      ],
+      "alternatives": [
+        {
+          "name": "Alternative requires trade-off review",
+          "tradeoff": "Confirm target-hosting responsibility and hard platform restrictions."
+        }
+      ],
+      "owner": "Lead architect / responsible owner",
+      "open_validation": [
+        "Confirm target-hosting responsibility and hard platform restrictions."
+      ]
+    },
+    {
+      "id": "ADR-CAND-DB-10",
+      "topic": "Per-workload data architecture",
+      "candidate": "Recommend logical data-store pattern; compare provider products and failover semantics.",
+      "status": "proposed",
+      "level": "info",
+      "rationale": "type=relational; consistency=strong; assessment: Recommend logical data-store pattern; compare provider products and failover semantics.",
+      "rule_ids": [
+        "DB-10"
+      ],
+      "row_ids": [
+        "DAT-01",
+        "DAT-05"
+      ],
+      "alternatives": [
+        {
+          "name": "Alternative requires trade-off review",
+          "tradeoff": "Validate operations, constraints and benchmarks per workload."
+        }
+      ],
+      "owner": "Lead architect / responsible owner",
+      "open_validation": [
+        "Validate operations, constraints and benchmarks per workload."
+      ]
+    },
+    {
+      "id": "ADR-CAND-SEC-11",
+      "topic": "Data sensitivity/residency",
+      "candidate": "Cloud regions, DR copies, data transfers, encryption and access must satisfy applicable controls.",
+      "status": "proposed",
+      "level": "caution",
+      "rationale": "classification=sensitive; geographic restrictions=no; assessment: Cloud regions, DR copies, data transfers, encryption and access must satisfy applicable controls.",
+      "rule_ids": [
+        "SEC-11"
+      ],
+      "row_ids": [
+        "DAT-03",
+        "DAT-04"
+      ],
+      "alternatives": [
+        {
+          "name": "Alternative requires trade-off review",
+          "tradeoff": "Obtain compliance authority, permitted locations, data lineage and control evidence."
+        }
+      ],
+      "owner": "Lead architect / responsible owner",
+      "open_validation": [
+        "Obtain compliance authority, permitted locations, data lineage and control evidence."
+      ]
+    },
+    {
+      "id": "ADR-CAND-ADR-16",
+      "topic": "Architect override active",
+      "candidate": "Chosen options override automated candidates for exploration only. Changed diagrams and exports inherit the proposal status.",
+      "status": "proposed",
+      "level": "caution",
+      "rationale": "topology=single; DR=auto; assessment: Chosen options override automated candidates for exploration only. Changed diagrams and exports inherit the proposal status.",
+      "rule_ids": [
+        "ADR-16"
+      ],
+      "row_ids": [
+        "REL-03",
+        "HDR-08"
+      ],
+      "alternatives": [
+        {
+          "name": "Alternative requires trade-off review",
+          "tradeoff": "Document justification, compare alternate risks, record owner and approval."
+        }
+      ],
+      "owner": "Lead architect / responsible owner",
+      "open_validation": [
+        "Document justification, compare alternate risks, record owner and approval."
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "infrastructure",
+      "type": "infrastructure",
+      "status": "proposed",
+      "component_ids": [
+        "NODE-CLIENT",
+        "NODE-DNS",
+        "NODE-EDGE",
+        "NODE-APP-A",
+        "NODE-DB-PRIMARY",
+        "NODE-BACKUP",
+        "NODE-DR-SCOPE"
+      ],
+      "summary": "Single fault zone (candidate only) candidate, Relational transactional store. RTO Unknown; RPO Unknown; scope unknown. All nodes and links are proposed logical candidates, not verified deployment facts. Source of product use cases remains the BRD. Required validation: Confirm region/site and actual fault-domain independence; do not infer region or zone availability. | Benchmark compute and data tier throughput under peak and impaired-zone load. | Confirm database durability, failover behavior, backups, IAM, monitoring, and provider eligibility.",
+      "mermaid_file": "diagrams/infrastructure.mmd",
+      "drawio_file": "diagrams/architecture.drawio"
+    },
+    {
+      "id": "network",
+      "type": "network",
+      "status": "proposed",
+      "component_ids": [
+        "NODE-N-CLIENT",
+        "NODE-N-DNS",
+        "NODE-N-ENTRY",
+        "NODE-N-PERIMETER",
+        "NODE-N-LB",
+        "NODE-N-APP-A",
+        "NODE-N-DB-A",
+        "NODE-N-EGRESS",
+        "NODE-N-SERVICE"
+      ],
+      "summary": "Site zones / DMZ and isolated app/data networks. Trust boundaries, zones/subnets and public/private paths are provisional. Actual IPAM, public subnet associations, provider-managed interfaces, routing and firewall rules must be verified. Required validation: Confirm real CIDR/IPAM allocations, public/private subnet eligibility, zone placement, routes, DNS and security/firewall rules; no IP addresses are assigned here. | Provider networking differs: AWS VPCs regional with AZ subnets; GCP VPCs global with regional subnets; Azure VNets regional. Managed service resources may live on provider-owned boundaries. | Confirm public or private ingress, internet egress/NAT and private endpoint eligibility, independent availability zone paths, and hybrid/partner failover before SDD.",
+      "mermaid_file": "diagrams/network.mmd",
+      "drawio_file": "diagrams/architecture.drawio"
+    },
+    {
+      "id": "dr",
+      "type": "dr",
+      "status": "proposed",
+      "component_ids": [
+        "NODE-D-OBS",
+        "NODE-D-TRAFFIC",
+        "NODE-D-APP",
+        "NODE-D-DB",
+        "NODE-D-BACKUP",
+        "NODE-D-RECAPP",
+        "NODE-D-RECDB",
+        "NODE-D-VERIFY"
+      ],
+      "summary": "Failure scope: TBD; RTO=Unknown; RPO=Unknown; candidate: Needs recovery inputs. These are targets, NOT achieved results. Required validation: Define recovery critical path: detection → failover authorization → data promotion/restore → app/IAM connectivity → routing → business verification. | Demonstrate application-level recovery, data consistency, dependency reattachment, failback and split-brain protections. | Document separate recovery objective for every in-scope failure scenario, including cyber/data corruption where relevant.",
+      "mermaid_file": "diagrams/dr.mmd",
+      "drawio_file": "diagrams/architecture.drawio"
+    },
+    {
+      "id": "data",
+      "type": "data_flow",
+      "status": "proposed",
+      "component_ids": [
+        "NODE-DF-INPUT",
+        "NODE-DF-APP",
+        "NODE-DF-DB",
+        "NODE-DF-BACK"
+      ],
+      "summary": "Only technical data paths are proposed here; product entities, use cases and APIs must come from BRDs. Required validation: Confirm authoritative data owners, transaction boundaries, query patterns, mutation/replay semantics and supported cross-region consistency. | Do not infer product schemas or event names.",
+      "mermaid_file": "diagrams/data.mmd",
+      "drawio_file": "diagrams/architecture.drawio"
+    },
+    {
+      "id": "security",
+      "type": "security",
+      "status": "proposed",
+      "component_ids": [
+        "NODE-S-CALLER",
+        "NODE-S-WAF",
+        "NODE-S-IAM",
+        "NODE-S-DB"
+      ],
+      "summary": "Network trust boundaries are logical; identity provider, data classification and compliance controls need owner validation. Required validation: Validate authentication/authorization ownership from BRD and architecture questionnaire. | Review segmentation, encryption, key recovery, sensitive data location, audit/retention and source-to-target trust.",
+      "mermaid_file": "diagrams/security.mmd",
+      "drawio_file": "diagrams/architecture.drawio"
+    }
+  ],
+  "conflicts": [],
+  "governance": {
+    "pre_sdd_gate": "G3",
+    "gate_status": "approved",
+    "signoffs": [
+      {
+        "role": "business_sponsor",
+        "applicable": false,
+        "na_reason": "No business sponsor is assigned; this is a personal practice app, as confirmed in HDR-02.",
+        "name": "Habiba",
+        "decision": null,
+        "at": "2026-12-09T09:25:53.176Z",
+        "stand_in": false,
+        "counted": false
+      },
+      {
+        "role": "product_owner_business_process_owner",
+        "applicable": true,
+        "na_reason": null,
+        "name": "Habiba",
+        "decision": "Approved",
+        "at": "2026-12-09T09:25:53.176Z",
+        "stand_in": false,
+        "counted": true
+      },
+      {
+        "role": "lead_principal_architect",
+        "applicable": true,
+        "na_reason": null,
+        "name": "Habiba",
+        "decision": "Approved",
+        "at": "2026-12-09T09:25:53.176Z",
+        "stand_in": false,
+        "counted": true
+      },
+      {
+        "role": "infrastructure_platform_owner",
+        "applicable": false,
+        "na_reason": "No deployment or managed platform is in scope; the target is one local workstation.",
+        "name": "Habiba",
+        "decision": null,
+        "at": "2026-12-09T09:25:53.176Z",
+        "stand_in": false,
+        "counted": false
+      },
+      {
+        "role": "network_owner",
+        "applicable": false,
+        "na_reason": "No deployed network or external integration is in scope.",
+        "name": "Habiba",
+        "decision": null,
+        "at": "2026-12-09T09:25:53.176Z",
+        "stand_in": false,
+        "counted": false
+      },
+      {
+        "role": "security_and_privacy_compliance",
+        "applicable": false,
+        "na_reason": "No organizational security or compliance function applies to this local personal practice app; residual privacy exposure is recorded and accepted by Habiba under G3-11.",
+        "name": "Habiba",
+        "decision": null,
+        "at": "2026-12-09T09:25:53.176Z",
+        "stand_in": false,
+        "counted": false
+      },
+      {
+        "role": "data_owner",
+        "applicable": true,
+        "na_reason": null,
+        "name": "Habiba",
+        "decision": "Approved",
+        "at": "2026-12-09T09:25:53.176Z",
+        "stand_in": false,
+        "counted": true
+      },
+      {
+        "role": "sre_operations",
+        "applicable": false,
+        "na_reason": "No deployment or hosted operations are in scope.",
+        "name": "Habiba",
+        "decision": null,
+        "at": "2026-12-09T09:25:53.176Z",
+        "stand_in": false,
+        "counted": false
+      },
+      {
+        "role": "finance_procurement",
+        "applicable": false,
+        "na_reason": "No procurement or external spend is in scope for this personal local practice app.",
+        "name": "Habiba",
+        "decision": null,
+        "at": "2026-12-09T09:25:53.176Z",
+        "stand_in": false,
+        "counted": false
+      },
+      {
+        "role": "architecture_review_authority",
+        "applicable": true,
+        "na_reason": null,
+        "name": "Habiba",
+        "decision": "Approved",
+        "at": "2026-12-09T09:25:53.176Z",
+        "stand_in": false,
+        "counted": true
+      }
+    ],
+    "conditions": [],
+    "exceptions": [],
+    "approved_at": "2026-12-09T09:25:53.176Z",
+    "authorized_to_start_sdd": true
+  },
+  "validation": {
+    "export_status": "approved_technical_handoff",
+    "sdd_source_intake": "ready_for_reconciliation",
+    "blockers": [],
+    "conflicts": [],
+    "advisories": [
+      {
+        "id": "OVERRIDE-review",
+        "message": "Override requires authority review; no automatic approval.",
+        "owner": "Architecture / platform owner",
+        "entry": null
+      }
+    ],
+    "checked_at": "2026-12-09T09:26:01.725Z"
+  }
+}

@@ -1,0 +1,150 @@
+﻿{
+    "actor":  {
+                  "name":  "Habiba",
+                  "type":  "person"
+              },
+    "ops":  [
+                {
+                    "op":  "confirm",
+                    "entry":  "BUS-03.1"
+                },
+                {
+                    "op":  "confirm",
+                    "entry":  "BUS-06.1"
+                },
+                {
+                    "op":  "confirm",
+                    "entry":  "BUS-07.1"
+                },
+                {
+                    "op":  "na",
+                    "entry":  "BUS-08.1",
+                    "reason":  "No customer, partner, or commercial obligations apply to this personal local practice app."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "SEC-01.1",
+                    "reason":  "Habiba confirmed dedicated security requirements are out of scope for the local practice app."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "SEC-02.1",
+                    "reason":  "Habiba confirmed dedicated security requirements are out of scope for the local practice app."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "SEC-03.1",
+                    "reason":  "Habiba confirmed dedicated security requirements are out of scope for the local practice app."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "SEC-04.1",
+                    "reason":  "Habiba confirmed dedicated security requirements are out of scope for the local practice app."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "SEC-05.1",
+                    "reason":  "Habiba confirmed dedicated security requirements are out of scope for the local practice app."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "SEC-06.1",
+                    "reason":  "Habiba confirmed dedicated security requirements are out of scope for the local practice app."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "SEC-07.1",
+                    "reason":  "Habiba confirmed dedicated security requirements are out of scope for the local practice app."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "SEC-08.1",
+                    "reason":  "Habiba confirmed dedicated security requirements are out of scope for the local practice app."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "INT-01.1",
+                    "reason":  "No external integrations are in scope; the BRD lists none."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "INT-02.1",
+                    "reason":  "No external integrations are in scope; the BRD lists none."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "INT-03.1",
+                    "reason":  "No external integrations are in scope; the BRD lists none."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "INT-04.1",
+                    "reason":  "No external integrations are in scope; the BRD lists none."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "INT-05.1",
+                    "reason":  "No external integrations are in scope; the BRD lists none."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "INT-06.1",
+                    "reason":  "No external integrations are in scope; the BRD lists none."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "INT-07.1",
+                    "reason":  "No external integrations are in scope; the BRD lists none."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "INT-08.1",
+                    "reason":  "No external integrations are in scope; the BRD lists none."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "INT-09.1",
+                    "reason":  "No external integrations are in scope; the BRD lists none."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "OPS-01.1",
+                    "reason":  "Hosted operations are out of scope because no deployment is planned."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "OPS-02.1",
+                    "reason":  "Hosted operations are out of scope because no deployment is planned."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "OPS-03.1",
+                    "reason":  "Hosted operations are out of scope because no deployment is planned."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "OPS-04.1",
+                    "reason":  "Hosted operations are out of scope because no deployment is planned."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "OPS-05.1",
+                    "reason":  "Hosted operations are out of scope because no deployment is planned."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "OPS-06.1",
+                    "reason":  "Hosted operations are out of scope because no deployment is planned."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "OPS-07.1",
+                    "reason":  "Hosted operations are out of scope because no deployment is planned."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "OPS-08.1",
+                    "reason":  "Hosted operations are out of scope because no deployment is planned."
+                }
+            ]
+}

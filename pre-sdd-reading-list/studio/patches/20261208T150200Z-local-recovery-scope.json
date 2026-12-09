@@ -1,0 +1,62 @@
+﻿{
+    "actor":  {
+                  "name":  "Habiba",
+                  "type":  "person"
+              },
+    "ops":  [
+                {
+                    "op":  "na",
+                    "entry":  "REL-01.1",
+                    "reason":  "Habiba confirmed this is a local practice app with no deployment; recovery, hosted availability, and restore objectives are out of scope."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "REL-02.1",
+                    "reason":  "Habiba confirmed this is a local practice app with no deployment; recovery, hosted availability, and restore objectives are out of scope."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "REL-03.1",
+                    "reason":  "Habiba confirmed this is a local practice app with no deployment; recovery, hosted availability, and restore objectives are out of scope."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "REL-04.1",
+                    "reason":  "Habiba confirmed this is a local practice app with no deployment; recovery, hosted availability, and restore objectives are out of scope."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "REL-05.1",
+                    "reason":  "Habiba confirmed this is a local practice app with no deployment; recovery, hosted availability, and restore objectives are out of scope."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "REL-06.1",
+                    "reason":  "Habiba confirmed this is a local practice app with no deployment; recovery, hosted availability, and restore objectives are out of scope."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "REL-07.1",
+                    "reason":  "Habiba confirmed this is a local practice app with no deployment; recovery, hosted availability, and restore objectives are out of scope."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "REL-08.1",
+                    "reason":  "Habiba confirmed this is a local practice app with no deployment; recovery, hosted availability, and restore objectives are out of scope."
+                },
+                {
+                    "op":  "na",
+                    "entry":  "REL-09.1",
+                    "reason":  "Habiba confirmed this is a local practice app with no deployment; recovery, hosted availability, and restore objectives are out of scope."
+                },
+                {
+                    "op":  "set",
+                    "entry":  "REL-10.1",
+                    "value":  "During normal local operation, saved book details, statuses, and ratings must remain correct. Loss of the local data is acceptable and no recovery commitment is made."
+                },
+                {
+                    "op":  "confirm",
+                    "entry":  "REL-10.1"
+                }
+            ]
+}

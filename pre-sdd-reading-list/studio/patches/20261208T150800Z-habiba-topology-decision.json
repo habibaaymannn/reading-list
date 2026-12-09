@@ -1,0 +1,14 @@
+﻿{
+    "actor":  {
+                  "name":  "Habiba",
+                  "type":  "person"
+              },
+    "ops":  [
+                {
+                    "topology":  "single",
+                    "op":  "decide",
+                    "reason":  "Habiba approved one local workstation for the greenfield local practice app; no multi-node deployment or remote failure-domain design is in scope.",
+                    "option":  "OPT-01"
+                }
+            ]
+}

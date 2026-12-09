@@ -1,0 +1,10 @@
+{
+  "actor": { "type": "person", "name": "Habiba" },
+  "ops": [
+    { "op": "na", "entry": "CAP-03.1", "reason": "Not important in this project, per Habiba's standing instruction." },
+    { "op": "na", "entry": "CAP-04.1", "reason": "Not important in this project, per Habiba's standing instruction." },
+    { "op": "na", "entry": "CAP-07.1", "reason": "Not important in this project, per Habiba's standing instruction." },
+    { "op": "na", "entry": "REL-01.1", "reason": "Not important in this project, per Habiba's standing instruction." },
+    { "op": "set-run", "stage": 1, "group": null }
+  ]
+}

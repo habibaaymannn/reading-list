@@ -1,0 +1,19 @@
+﻿{
+  "actor": {"type":"person","name":"Habiba"},
+  "ops": [
+    {"op":"check","id":"G3-01","status":"N/A","reason":"Personal practice app has no separate business sponsor; Habiba is the product owner and approved the qualitative outcome and scope."},
+    {"op":"check","id":"G3-02","status":"Done","reason":"The greenfield to local workstation path is recorded in HDR-07, HDR-08, and chunk 02."},
+    {"op":"check","id":"G3-03","status":"N/A","reason":"Greenfield app with no source system or migration."},
+    {"op":"check","id":"G3-04","status":"N/A","reason":"Personal local practice app; the approved success outcome is qualitative ease of reading and use, with no numeric capacity or performance targets requested."},
+    {"op":"check","id":"G3-05","status":"Done","reason":"Strong consistency is confirmed; temporary inconvenience and rebuilding after local data loss are accepted; no service availability, RTO, or RPO target applies."},
+    {"op":"check","id":"G3-06","status":"Done","reason":"Reading-interest data is classified sensitive, there are no residency restrictions, and the local single-owner scope is recorded. R-02 is mapped to Habiba and accepted under G3-11; dedicated app security is out of scope."},
+    {"op":"check","id":"G3-07","status":"Done","reason":"No external integrations or deployed network are in scope."},
+    {"op":"check","id":"G3-08","status":"N/A","reason":"Personal local practice app with no deployment, procurement, or launch commitment; no financial or delivery envelope applies. Habiba owns the budget and costs/TCO remain TBD."},
+    {"op":"check","id":"G3-09","status":"N/A","reason":"Greenfield; there is no existing estate to inventory."},
+    {"op":"check","id":"G3-10","status":"N/A","reason":"No migration overlay applies."},
+    {"op":"check","id":"G3-11","status":"Done","reason":"Habiba explicitly accepts R-01 (permanent local data loss) and R-02 (privacy exposure from sensitive reading interests without dedicated app security); no hard conflicts or blockers remain."},
+    {"op":"check","id":"G3-12","status":"Done","reason":"OPT-01 is selected with rationale and reversal trigger recorded; comparison is unweighted, costs/TCO are TBD, and no PoCs are required for this scope."},
+    {"op":"check","id":"G3-13","status":"Done","reason":"Acceptance checks AT-01 through AT-04 and Habiba's implementation-time responsibility are documented; checks are planned and have not been run."},
+    {"op":"check","id":"G3-14","status":"Done","reason":"Applicable approvals and N/A roles are identified; no conditions apply; review again if deployment, sharing, integrations, backup, or multi-user access enters scope."}
+  ]
+}

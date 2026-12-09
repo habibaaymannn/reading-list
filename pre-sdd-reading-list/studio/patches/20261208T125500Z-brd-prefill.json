@@ -1,0 +1,15 @@
+{
+  "actor": { "type": "agent", "name": "pre-sdd-unifier" },
+  "ops": [
+    { "op": "set", "entry": "HDR-01.1", "value": "Reading List", "source": { "type": "brd", "text": "BRD: READING cover" }, "evidence": "Reading List" },
+    { "op": "set", "entry": "BUS-01.1", "value": "A personal list to remember books the owner plans to read and has finished; no measurable success KPI is stated.", "source": { "type": "brd", "text": "BRD: READING 01" }, "evidence": "The owner needs one place to remember books they plan to read and keep track of books they have finished." },
+    { "op": "set", "entry": "BUS-03.1", "value": "In scope: add books, view the personal list, change reading status, and optionally rate finished books. Out of scope: accounts and sharing.", "source": { "type": "brd", "text": "BRD: READING 04" }, "evidence": "The In Scope and Out of Scope sections list these capabilities and exclusions." },
+    { "op": "set", "entry": "BUS-06.1", "value": "One owner. English book details and status labels. Geography and accessibility or localization commitments are not specified.", "source": { "type": "brd", "text": "BRD: READING 02" }, "evidence": "The Facts section states one person uses the app; chunk 11 names English status names and book details." },
+    { "op": "set", "entry": "BUS-07.1", "value": "No user accounts and no sharing with other people.", "source": { "type": "brd", "text": "BRD: READING 04" }, "evidence": "The Out of Scope section excludes user accounts and sharing." },
+    { "op": "set", "entry": "DAT-01.1", "value": "The Book Owner maintains one personal list of books. Each book has a title, optional author recorded as NA when omitted, reading status, and optional rating from 1 to 5 after finishing.", "source": { "type": "brd", "text": "BRD: READING 03" }, "evidence": "Personal Book List, Reading Status, and Rating definitions." },
+    { "op": "set", "entry": "DAT-07.1", "value": "single", "source": { "type": "brd", "text": "BRD: READING 02" }, "evidence": "One owner; accounts and sharing are not needed." },
+    { "op": "set", "entry": "SEC-02.1", "value": "The Book Owner is the only user; user accounts are not needed.", "source": { "type": "brd", "text": "BRD: READING 04" }, "evidence": "The sole persona is the Book Owner; accounts are out of scope." },
+    { "op": "set", "entry": "INT-01.1", "value": "No external business systems or partners are in scope.", "source": { "type": "brd", "text": "BRD: READING 08" }, "evidence": "The Integrations section says none apply for this release." },
+    { "op": "set-run", "stage": 1, "group": null }
+  ]
+}

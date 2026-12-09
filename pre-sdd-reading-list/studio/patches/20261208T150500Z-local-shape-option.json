@@ -1,0 +1,19 @@
+﻿{
+    "actor":  {
+                  "name":  "E2E Architect",
+                  "type":  "agent"
+              },
+    "ops":  [
+                {
+                    "op":  "set-option",
+                    "name":  "Single local workstation, one relational store, no remote recovery",
+                    "shape":  {
+                                  "topology":  "single",
+                                  "network":  "private",
+                                  "dr":  null,
+                                  "data":  "local relational data, strongly consistent; no backup or replication",
+                                  "hosting":  "onprem"
+                              }
+                }
+            ]
+}

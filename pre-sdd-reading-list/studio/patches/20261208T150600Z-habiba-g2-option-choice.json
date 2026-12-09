@@ -1,0 +1,12 @@
+﻿{
+    "actor":  {
+                  "name":  "Habiba",
+                  "type":  "person"
+              },
+    "ops":  [
+                {
+                    "op":  "decide",
+                    "option":  "OPT-01"
+                }
+            ]
+}

@@ -1,0 +1,7 @@
+﻿{
+  "actor": {"type":"agent","name":"E2E Architect"},
+  "ops": [
+    {"op":"reopen","reason":"Post-approval handoff synchronization found stale G3-pending wording in chunks 05 and 10 and a placeholder unknown in chunk 12; correct and re-review these before handoff."},
+    {"op":"set-version","version":"1.1"}
+  ]
+}

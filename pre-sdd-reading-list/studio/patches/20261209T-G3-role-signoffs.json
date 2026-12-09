@@ -1,0 +1,15 @@
+﻿{
+  "actor": {"type":"person","name":"Habiba"},
+  "ops": [
+    {"op":"sign","role":"business_sponsor","applicable":false,"reason":"No business sponsor is assigned; this is a personal practice app, as confirmed in HDR-02."},
+    {"op":"sign","role":"product_owner_business_process_owner","decision":"Approved"},
+    {"op":"sign","role":"lead_principal_architect","decision":"Approved"},
+    {"op":"sign","role":"infrastructure_platform_owner","applicable":false,"reason":"No deployment or managed platform is in scope; the target is one local workstation."},
+    {"op":"sign","role":"network_owner","applicable":false,"reason":"No deployed network or external integration is in scope."},
+    {"op":"sign","role":"security_and_privacy_compliance","applicable":false,"reason":"No organizational security or compliance function applies to this local personal practice app; residual privacy exposure is recorded and accepted by Habiba under G3-11."},
+    {"op":"sign","role":"data_owner","decision":"Approved"},
+    {"op":"sign","role":"sre_operations","applicable":false,"reason":"No deployment or hosted operations are in scope."},
+    {"op":"sign","role":"finance_procurement","applicable":false,"reason":"No procurement or external spend is in scope for this personal local practice app."},
+    {"op":"sign","role":"architecture_review_authority","decision":"Approved"}
+  ]
+}

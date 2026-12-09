@@ -1,0 +1,9 @@
+{
+  "actor": { "type": "person", "name": "Habiba" },
+  "ops": [
+    { "op": "na", "entry": "HDR-02.1", "reason": "Not important in this project, per Habiba's standing instruction." },
+    { "op": "na", "entry": "HDR-03.1", "reason": "Not important in this project, per Habiba's standing instruction." },
+    { "op": "na", "entry": "HDR-04.1", "reason": "Not important in this project, per Habiba's standing instruction." },
+    { "op": "na", "entry": "HDR-05.1", "reason": "Not important in this project, per Habiba's standing instruction." }
+  ]
+}

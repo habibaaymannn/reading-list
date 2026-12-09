@@ -1,0 +1,9 @@
+﻿{
+  "actor": {"type":"person","name":"Habiba"},
+  "ops": [{
+    "op":"decide",
+    "topology":"single",
+    "reason":"One local workstation is the intended target; no multi-node deployment or remote failure-domain design is in scope.",
+    "option":"OPT-01"
+  }]
+}

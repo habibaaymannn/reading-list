@@ -1,0 +1,6 @@
+{
+  "actor": { "type": "person", "name": "Habiba" },
+  "ops": [
+    { "op": "set-overlay", "applies": false }
+  ]
+}
