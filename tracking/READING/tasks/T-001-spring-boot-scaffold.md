@@ -2,7 +2,7 @@
 
 | Field | Value |
 |---|---|
-| Status | In progress |
+| Status | In review |
 | Phase / Layer | P1 / foundation |
 | Slice | - |
 | depends_on | - |
@@ -56,3 +56,4 @@ Create the Java 21 / Spring Boot application shell with Maven Wrapper and the ap
 |---|---|---|---|
 | 2026-12-09 | codex | - → Planned | plan READING/P1 |
 | 2026-12-09 | codex | Planned → In progress | Start scaffold: Java 21 / Spring Boot 3.5+ in implementation/backend. |
+| 2026-12-09 | codex | In progress → In review | Audit-mode mechanical checks pass; Docker is not used per user instruction; user reports successful PostgreSQL startup |

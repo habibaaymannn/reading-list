@@ -1,6 +1,6 @@
 | ID | Title | Phase | Slice | Layer | Status | depends_on | UC | Agent | Updated |
 |---|---|---|---|---|---|---|---|---|---|
-| READING/T-001 | Spring Boot application and Maven scaffold | P1 | - | foundation | In progress | - | UC-01, UC-02, UC-03, UC-04 | codex | 2026-12-09 |
+| READING/T-001 | Spring Boot application and Maven scaffold | P1 | - | foundation | In review | - | UC-01, UC-02, UC-03, UC-04 | codex | 2026-12-09 |
 | READING/T-002 | Book schema, entity, and repository | P1 | - | data | Planned | T-001 | UC-01, UC-02, UC-03, UC-04 | - | 2026-12-09 |
 | READING/T-003 | Shared domain types and service contract | P1 | - | domain | Planned | T-002 | UC-01, UC-02, UC-03, UC-04 | - | 2026-12-09 |
 | READING/T-004 | Add book operation | P1 | - | domain | Planned | T-003 | UC-01 | - | 2026-12-09 |
