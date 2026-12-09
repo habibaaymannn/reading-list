@@ -1,11 +1,11 @@
 | Item | Kind | Owner task | Status |
 |---|---|---|---|
-| implementation/backend/pom.xml | file | READING/T-001 | In progress |
-| implementation/backend/src/main/resources/application.properties | file | READING/T-001 | In progress |
-| implementation/backend/.mvn/wrapper/maven-wrapper.properties | file | READING/T-001 | In progress |
-| implementation/backend/mvnw | file | READING/T-001 | In progress |
-| implementation/backend/mvnw.cmd | file | READING/T-001 | In progress |
-| ReadingListApplication | class | READING/T-001 | In progress |
+| implementation/backend/pom.xml | file | READING/T-001 | Done |
+| implementation/backend/src/main/resources/application.properties | file | READING/T-001 | Done |
+| implementation/backend/.mvn/wrapper/maven-wrapper.properties | file | READING/T-001 | Done |
+| implementation/backend/mvnw | file | READING/T-001 | Done |
+| implementation/backend/mvnw.cmd | file | READING/T-001 | Done |
+| ReadingListApplication | class | READING/T-001 | Done |
 | book | table | READING/T-002 | Planned |
 | Book | class | READING/T-002 | Planned |
 | BookRepository | interface | READING/T-002 | Planned |

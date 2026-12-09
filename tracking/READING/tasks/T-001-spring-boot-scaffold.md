@@ -1,15 +1,15 @@
-# READING/T-001 - Spring Boot application and Maven scaffold
+﻿# READING/T-001 - Spring Boot application and Maven scaffold
 
 | Field | Value |
 |---|---|
-| Status | In review |
+| Status | Done |
 | Phase / Layer | P1 / foundation |
 | Slice | - |
 | depends_on | - |
 | Unblocks | READING/T-002, READING/T-014 |
 | Size | M (one session) |
 | Risk | high (database credential configuration connects the app to personal reading data; P9 detects password configuration) |
-| Agent / started / finished | codex / 2026-12-09 / - |
+| Agent / started / finished | codex / 2026-12-09 / 2026-12-09 |
 | Start commit | 3174bd3 |
 | Layers to touch | foundation (LLD 6.3) · api (LLD 9.1) |
 
@@ -51,9 +51,13 @@ Create the Java 21 / Spring Boot application shell with Maven Wrapper and the ap
 ## Tests
 - no test: LLD 16.2 and 16.3 exclude unit and integration tests; browser coverage is tracked separately.
 
+## Evidence
+- User reported successful Maven compilation and Spring Boot startup with PostgreSQL database reading_list; independent audit PASS in audits/T-001-audit-1.md.
+
 ## History
 | Date | Agent | From → To | Reason |
 |---|---|---|---|
 | 2026-12-09 | codex | - → Planned | plan READING/P1 |
 | 2026-12-09 | codex | Planned → In progress | Start scaffold: Java 21 / Spring Boot 3.5+ in implementation/backend. |
 | 2026-12-09 | codex | In progress → In review | Audit-mode mechanical checks pass; Docker is not used per user instruction; user reports successful PostgreSQL startup |
+| 2026-12-09 | codex | In review -> Done | Independent audit PASS; Docker doctor skipped per user direction |
