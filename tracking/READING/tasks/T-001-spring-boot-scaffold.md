@@ -26,7 +26,8 @@ Create the Java 21 / Spring Boot application shell with Maven Wrapper and the ap
 
 ## Why this way
 - Straight implementation of the approved Java 21 / Spring Boot stack in LLD 6.3; the local app remains one long-running application as described in LLD 6.2a.
-- Pin the Maven Wrapper distribution version as required by LLD 6.3; resolve any stack-version conflict before implementation.
+- Pin Maven Wrapper 3.10.2 using the script-only wrapper distribution, which does not require a wrapper JAR.
+- Use the conventional Java package `com.readinglist` for the named application class; LLD 7.2 leaves package naming to implementation.
 
 ## Owns
 - file `implementation/backend/pom.xml`
@@ -38,9 +39,9 @@ Create the Java 21 / Spring Boot application shell with Maven Wrapper and the ap
 ## Touches
 
 ## Definition of done
-- [ ] Maven Wrapper and Spring Boot app start successfully.
+- [ ] Wrapper scripts and Spring Boot scaffold are present; verify Maven compilation and app startup when Maven Central is reachable.
 - [ ] Spring Web, Spring Data JPA, and PostgreSQL JDBC dependencies match the approved stack.
-- [ ] Maven Wrapper distribution version is pinned and recorded.
+- [x] Maven Wrapper distribution 3.10.2 is pinned in `maven-wrapper.properties`.
 - [ ] Commits carry `Task: READING/T-001`.
 
 ## Tests
