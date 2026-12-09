@@ -39,7 +39,9 @@ Create the Java 21 / Spring Boot application shell with Maven Wrapper and the ap
 ## Touches
 
 ## Definition of done
-- [ ] Wrapper scripts and Spring Boot scaffold are present; verify Maven compilation and app startup when Maven Central is reachable.
+- [x] Maven Wrapper scripts and Spring Boot scaffold are present.
+- [x] Maven compilation succeeds (reported by user on 2026-12-09).
+- [ ] Confirm the application starts successfully.
 - [ ] Spring Web, Spring Data JPA, and PostgreSQL JDBC dependencies match the approved stack.
 - [x] Maven Wrapper distribution 3.10.2 is pinned in `maven-wrapper.properties`.
 - [ ] Commits carry `Task: READING/T-001`.
