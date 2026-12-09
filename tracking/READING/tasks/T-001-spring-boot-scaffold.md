@@ -2,15 +2,15 @@
 
 | Field | Value |
 |---|---|
-| Status | Planned |
+| Status | In progress |
 | Phase / Layer | P1 / foundation |
 | Slice | - |
 | depends_on | - |
 | Unblocks | READING/T-002, READING/T-014 |
 | Size | M (one session) |
 | Risk | medium (runtime and build setup) |
-| Agent / started / finished | - |
-| Start commit | - |
+| Agent / started / finished | codex / 2026-12-09 / - |
+| Start commit | 3174bd3 |
 | Layers to touch | foundation (LLD 6.3) · api (LLD 9.1) |
 
 ## Goal
@@ -50,3 +50,4 @@ Create the Java 21 / Spring Boot application shell with Maven Wrapper and the ap
 | Date | Agent | From → To | Reason |
 |---|---|---|---|
 | 2026-12-09 | codex | - → Planned | plan READING/P1 |
+| 2026-12-09 | codex | Planned → In progress | Start scaffold: Java 21 / Spring Boot 3.5+ in implementation/backend. |
