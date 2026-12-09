@@ -8,7 +8,7 @@
 | depends_on | - |
 | Unblocks | READING/T-002, READING/T-014 |
 | Size | M (one session) |
-| Risk | medium (runtime and build setup) |
+| Risk | high (database credential configuration connects the app to personal reading data; P9 detects password configuration) |
 | Agent / started / finished | codex / 2026-12-09 / - |
 | Start commit | 3174bd3 |
 | Layers to touch | foundation (LLD 6.3) · api (LLD 9.1) |
@@ -43,10 +43,10 @@ Create the Java 21 / Spring Boot application shell with Maven Wrapper and the ap
 ## Definition of done
 - [x] Maven Wrapper scripts and Spring Boot scaffold are present.
 - [x] Maven compilation succeeds (reported by user on 2026-12-09).
-- [ ] Confirm the application starts successfully with PostgreSQL running and a database available.
-- [ ] Spring Web, Spring Data JPA, and PostgreSQL JDBC dependencies match the approved stack.
+- [x] Application startup confirmed by user with PostgreSQL running and the `reading_list` database available (2026-12-09).
+- [x] Spring Web, Spring Data JPA, and PostgreSQL JDBC dependencies match the approved stack in `pom.xml`.
 - [x] Maven Wrapper distribution 3.10.2 is pinned in `maven-wrapper.properties`.
-- [ ] Commits carry `Task: READING/T-001`.
+- [x] Commits carry `Task: READING/T-001`.
 
 ## Tests
 - no test: LLD 16.2 and 16.3 exclude unit and integration tests; browser coverage is tracked separately.
